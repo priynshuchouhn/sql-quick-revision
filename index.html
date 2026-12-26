@@ -1,0 +1,2113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SQL Quick Revision</title>
+<!-- seo:start (search engines, link previews and AI assistants; nothing here is shown on the page) -->
+<meta name="description" content="Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.">
+<meta name="author" content="Priyanshu Chouhan">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://priynshuchouhn.github.io/sql-quick-revision/">
+<meta name="theme-color" content="#1c4fd1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SQL kit by Priyanshu Chouhan">
+<meta property="og:title" content="SQL Quick Revision">
+<meta property="og:description" content="Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.">
+<meta property="og:url" content="https://priynshuchouhn.github.io/sql-quick-revision/">
+<meta property="og:image" content="https://priynshuchouhn.github.io/sql-quick-revision/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SQL Quick Revision: 22 topics, Syntax table, Flashcards and quiz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SQL Quick Revision">
+<meta name="twitter:description" content="Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.">
+<meta name="twitter:image" content="https://priynshuchouhn.github.io/sql-quick-revision/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"@id":"https://priynshuchouhn.github.io/sql-quick-revision/#page","url":"https://priynshuchouhn.github.io/sql-quick-revision/","name":"SQL Quick Revision","description":"Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Revision guide","educationalLevel":"Beginner to advanced","audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":["SQL","MySQL","Databases","Coding interview preparation"],"teaches":["SQL & Database Fundamentals","SQL Syntax Fundamentals","Databases & Schemas","SQL Data Types","Keys & Constraints","Table Creation & Data Manipulation","SELECT Fundamentals","Operators & Expressions","Aggregate Functions","Joins","Built-in Functions","Subqueries","Set Operations","Views & Indexes","Transactions","Common Table Expressions","Window Functions","Stored Procedures & Functions","Triggers & Scheduled Events","Users, Roles & Privileges","Partitioning, Import & Export","Query Optimization"],"author":{"@type":"Person","name":"Priyanshu Chouhan","url":"https://priynshuchouhn.github.io/"},"publisher":{"@type":"Person","name":"Priyanshu Chouhan","url":"https://priynshuchouhn.github.io/"},"dateModified":"2026-12-25","image":"https://priynshuchouhn.github.io/sql-quick-revision/og.png","mainEntity":{"@id":"https://priynshuchouhn.github.io/sql-quick-revision/#list"},"relatedLink":["https://priynshuchouhn.github.io/sql-sheet/","https://priynshuchouhn.github.io/dsa-sheet/","https://priynshuchouhn.github.io/dsa-quick-revision/"],"isPartOf":{"@type":"WebSite","@id":"https://priynshuchouhn.github.io/#site","url":"https://priynshuchouhn.github.io/","name":"Priyanshu Chouhan"}},{"@type":"ItemList","@id":"https://priynshuchouhn.github.io/sql-quick-revision/#list","name":"Topics","numberOfItems":22,"itemListElement":[{"@type":"ListItem","position":1,"name":"SQL & Database Fundamentals","url":"https://priynshuchouhn.github.io/sql-quick-revision/#fundamentals","description":"Tables, rows, relationships and the five families of commands."},{"@type":"ListItem","position":2,"name":"SQL Syntax Fundamentals","url":"https://priynshuchouhn.github.io/sql-quick-revision/#syntax","description":"Statements, comments, names, literal values and which quote to use where."},{"@type":"ListItem","position":3,"name":"Databases & Schemas","url":"https://priynshuchouhn.github.io/sql-quick-revision/#databases","description":"Create, inspect and change databases and table structure."},{"@type":"ListItem","position":4,"name":"SQL Data Types","url":"https://priynshuchouhn.github.io/sql-quick-revision/#data-types","description":"Pick the smallest type that fits, and never store money in FLOAT."},{"@type":"ListItem","position":5,"name":"Keys & Constraints","url":"https://priynshuchouhn.github.io/sql-quick-revision/#keys","description":"Rules that keep rows unique, complete and correctly linked."},{"@type":"ListItem","position":6,"name":"Table Creation & Data Manipulation","url":"https://priynshuchouhn.github.io/sql-quick-revision/#tables-dml","description":"CREATE, INSERT, UPDATE, DELETE and how they differ from TRUNCATE and DROP."},{"@type":"ListItem","position":7,"name":"SELECT Fundamentals","url":"https://priynshuchouhn.github.io/sql-quick-revision/#select","description":"The clauses of a query, and the order they really run in."},{"@type":"ListItem","position":8,"name":"Operators & Expressions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#operators","description":"Compare, combine and match values without tripping over NULL."},{"@type":"ListItem","position":9,"name":"Aggregate Functions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#aggregates","description":"Many rows in, one number out, per group."},{"@type":"ListItem","position":10,"name":"Joins","url":"https://priynshuchouhn.github.io/sql-quick-revision/#joins","description":"Combine tables side by side by matching rows."},{"@type":"ListItem","position":11,"name":"Built-in Functions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#functions","description":"The text, number, date and conversion functions you use every day."},{"@type":"ListItem","position":12,"name":"Subqueries","url":"https://priynshuchouhn.github.io/sql-quick-revision/#subqueries","description":"A query inside a query: in WHERE, FROM, SELECT or HAVING."},{"@type":"ListItem","position":13,"name":"Set Operations","url":"https://priynshuchouhn.github.io/sql-quick-revision/#set-operations","description":"Stack the results of two queries: union, intersection, difference."},{"@type":"ListItem","position":14,"name":"Views & Indexes","url":"https://priynshuchouhn.github.io/sql-quick-revision/#views-indexes","description":"Save a query under a name, and make lookups fast."},{"@type":"ListItem","position":15,"name":"Transactions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#transactions","description":"All of it happens, or none of it does. Plus isolation and locks."},{"@type":"ListItem","position":16,"name":"Common Table Expressions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#ctes","description":"Name each step of a long query, and loop with recursion."},{"@type":"ListItem","position":17,"name":"Window Functions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#windows","description":"Calculate across related rows without collapsing them."},{"@type":"ListItem","position":18,"name":"Stored Procedures & Functions","url":"https://priynshuchouhn.github.io/sql-quick-revision/#procedures","description":"Programs that live in the database: variables, loops, cursors, errors."},{"@type":"ListItem","position":19,"name":"Triggers & Scheduled Events","url":"https://priynshuchouhn.github.io/sql-quick-revision/#triggers-events","description":"Code that runs by itself: on a row change, or on a clock."},{"@type":"ListItem","position":20,"name":"Users, Roles & Privileges","url":"https://priynshuchouhn.github.io/sql-quick-revision/#access","description":"Who can connect, and what they are allowed to do."},{"@type":"ListItem","position":21,"name":"Partitioning, Import & Export","url":"https://priynshuchouhn.github.io/sql-quick-revision/#partitions-io","description":"Split a huge table into pieces, and move data in and out as files."},{"@type":"ListItem","position":22,"name":"Query Optimization","url":"https://priynshuchouhn.github.io/sql-quick-revision/#optimization","description":"Find out why a query is slow, then fix it."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://priynshuchouhn.github.io/"},{"@type":"ListItem","position":2,"name":"SQL Quick Revision","item":"https://priynshuchouhn.github.io/sql-quick-revision/"}]}]}</script>
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;650;750&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #ffffff; --wash: #eef3fb; --line: #d3dcea; --ink: #14203a; --soft: #52607a;
+    --blue: #1c4fd1; --on-blue: #ffffff; --marker: #ffe14d;
+    --easy: #17704a; --medium: #8a5300; --hard: #b3263a;
+    --L: 45%; --on-c: #ffffff; --h: 222;
+    --shadow: 0 1px 2px rgba(20,32,58,.07), 0 6px 16px rgba(20,32,58,.07);
+    --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --mono: "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+  :root[data-theme=dark] {
+    color-scheme: dark;
+    --paper: #10182a; --wash: #0b1220; --line: #2e3c59; --ink: #e8edf7; --soft: #a5b2cb;
+    --blue: #8fb2ff; --on-blue: #10182a; --marker: #f5d53c;
+    --easy: #6fd3a3; --medium: #f0bd6a; --hard: #ff95a2;
+    --L: 66%; --on-c: #10182a;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 20px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; display: flex; flex-direction: column; height: 100dvh; overflow: hidden;
+         background: var(--wash); color: var(--ink); font: 400 14.5px/1.5 var(--sans); }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .hue { --c: hsl(var(--h) 62% var(--L)); }
+
+  /* ---------- top bar ---------- */
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 20px;
+         background: var(--paper); border-bottom: 1px solid var(--line); z-index: 5; }
+  .brand { cursor: pointer; }
+  .brand h1 { margin: 0; font-size: 19px; font-weight: 750; letter-spacing: -.01em; }
+  .brand h1 mark { background: var(--marker); color: #14203a; padding: 0 .2em; border-radius: 3px; }
+  .brand p { margin: 1px 0 0; color: var(--soft); font-size: 12.5px; }
+  .search { position: relative; flex: 1 1 220px; max-width: 340px; }
+  .search input { width: 100%; padding: 9px 34px 9px 14px; border: 1.5px solid var(--line);
+         border-radius: 999px; background: var(--wash); transition: border-color .15s, box-shadow .15s; }
+  .search input:focus { outline: 0; border-color: var(--blue);
+         box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 18%, transparent); }
+  .search kbd { position: absolute; right: 12px; top: 50%; translate: 0 -50%; font: 500 11px var(--mono);
+         color: var(--soft); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; pointer-events: none; }
+  .search input:focus + kbd, .search input:not(:placeholder-shown) + kbd { display: none; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { padding: 8px 14px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+         cursor: pointer; font-weight: 500; white-space: nowrap; text-decoration: none; color: inherit;
+         transition: transform .12s, border-color .15s, background .15s; }
+  .btn:hover { border-color: var(--blue); transform: translateY(-1px); }
+  .btn:active { transform: scale(.96); }
+  .btn.primary, .btn.on { background: var(--blue); border-color: var(--blue); color: var(--on-blue); font-weight: 650; }
+  .btn.icon { width: 38px; padding: 8px 0; text-align: center; }
+  .meters { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+  .meter { min-width: 118px; font-size: 12px; color: var(--soft); }
+  .meter b { color: var(--ink); font: 700 12px var(--mono); float: right; }
+  .meter i { display: block; clear: both; height: 6px; margin-top: 5px; border-radius: 6px; background: var(--line); overflow: hidden; }
+  .meter i::after { content: ""; display: block; height: 100%; width: var(--w, 0%); border-radius: 6px;
+         background: var(--fill, var(--blue)); transition: width .5s cubic-bezier(.2,.8,.3,1); }
+  .best { font: 700 12px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--wash); white-space: nowrap; }
+
+  /* ---------- layout ---------- */
+  .shell { flex: 1; min-height: 0; display: flex; }
+  #side { flex: none; width: 250px; overflow: auto; padding: 14px 10px 30px; background: var(--paper); border-right: 1px solid var(--line); }
+  #side a { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 10px; color: inherit;
+            text-decoration: none; font-weight: 500; }
+  #side a:hover { background: var(--wash); }
+  #side a.on { background: color-mix(in srgb, var(--c, var(--blue)) 14%, var(--paper)); font-weight: 650; }
+  #side .no { flex: none; width: 26px; height: 22px; display: grid; place-items: center; border-radius: 7px;
+              font: 700 11px var(--mono); background: var(--c, var(--ink)); color: var(--on-c); }
+  #side a.plain .no { background: var(--wash); color: var(--soft); }
+  #side .tk { margin-left: auto; color: var(--easy); font-weight: 700; visibility: hidden; }
+  #side a.done .tk { visibility: visible; }
+  #side hr { border: 0; border-top: 1px solid var(--line); margin: 8px 6px; }
+  #stage { flex: 1; min-width: 0; overflow: auto; overflow-anchor: none; padding: 22px 28px 80px;
+           background: radial-gradient(circle, var(--line) 1.1px, transparent 1.3px) 0 0 / 22px 22px local, var(--wash); }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  .tip { margin: 0 0 16px; color: var(--soft); font-size: 13.5px; }
+  .tip b { color: var(--ink); font-weight: 650; }
+  h2.view { margin: 0 0 4px; font-size: 24px; font-weight: 750; letter-spacing: -.01em; }
+
+  /* ---------- home grid ---------- */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 12px; }
+  .tile { position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 132px; padding: 14px 14px 16px;
+          border-radius: 16px; background: var(--c); color: var(--on-c); text-decoration: none; overflow: hidden;
+          box-shadow: var(--shadow); transition: transform .14s, box-shadow .14s; animation: pop .32s cubic-bezier(.2,.8,.3,1) both;
+          animation-delay: calc(var(--i) * 18ms); }
+  @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+  .tile:hover { transform: translateY(-3px); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 25%, transparent), var(--shadow); }
+  .tile:active { transform: scale(.98); }
+  .tile .no { font: 700 11px var(--mono); opacity: .75; }
+  .tile .t { font-size: 17px; font-weight: 750; line-height: 1.2; padding-right: 26px; }
+  .tile .gist { font-size: 12.5px; line-height: 1.35; opacity: .9; flex: 1; }
+  .tile .meta { font: 500 11px var(--mono); opacity: .85; }
+  .tile.done { background: color-mix(in srgb, var(--c) 72%, var(--paper)); }
+  .tick { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; padding: 0; border-radius: 50%;
+          border: 2px solid color-mix(in srgb, var(--on-c) 55%, transparent); background: transparent; color: transparent;
+          cursor: pointer; font: 700 13px/1 var(--sans); transition: transform .15s, background .15s; z-index: 1; }
+  .tick:hover { transform: scale(1.15); color: var(--on-c); }
+  .done > .tick { background: var(--on-c); border-color: var(--on-c); color: var(--c); }
+
+  /* ---------- topic page ---------- */
+  .back { display: none; }
+  .hero { position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 18px; padding: 20px 22px;
+          border-radius: 20px; background: var(--c); color: var(--on-c); box-shadow: var(--shadow); }
+  .hero .txt { flex: 1 1 320px; min-width: 0; }
+  .hero .no { font: 700 12px var(--mono); opacity: .8; letter-spacing: .06em; text-transform: uppercase; }
+  .hero h2 { margin: 2px 0 6px; font-size: 30px; font-weight: 750; line-height: 1.1; letter-spacing: -.015em; }
+  .hero p { margin: 0; font-size: 15px; opacity: .95; max-width: 56ch; }
+  .hero .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero .btn { background: color-mix(in srgb, var(--on-c) 14%, transparent); border-color: transparent; color: var(--on-c); font-weight: 650; }
+  .hero .btn:hover { background: color-mix(in srgb, var(--on-c) 24%, transparent); }
+  .hero .btn.is { background: var(--on-c); color: var(--c); }
+  .chips { position: sticky; top: -22px; z-index: 3; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+           margin: 12px -6px 0; padding: 8px 6px; background: color-mix(in srgb, var(--wash) 88%, transparent); backdrop-filter: blur(6px); }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips button { flex: none; padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+           cursor: pointer; font-size: 13px; font-weight: 500; transition: background .15s, border-color .15s; }
+  .chips button:hover { border-color: var(--c); }
+  .chips button.on { background: var(--c); border-color: var(--c); color: var(--on-c); font-weight: 650; }
+  .sec { margin-top: 12px; padding: 18px 20px 20px; border-radius: 16px; background: var(--paper); border: 1.5px solid var(--line);
+         scroll-margin-top: 44px; transition: box-shadow .3s; }
+  .sec.flash { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 35%, transparent); }
+  .sec > h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 17px; font-weight: 750; }
+  .sec > h3 span { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 8px;
+         font: 700 11px var(--mono); background: color-mix(in srgb, var(--c) 16%, var(--paper)); color: var(--c); }
+  .sec h4 { margin: 18px 0 8px; font-size: 15px; font-weight: 750; }
+  .sec p { margin: 0 0 10px; }
+  .sec > :last-child, .pat > :last-child { margin-bottom: 0; }
+  .sec ul, .sec ol { margin: 0 0 10px; padding-left: 22px; }
+  .sec li { margin: 3px 0; }
+  .sec li::marker { color: var(--c); font-weight: 700; }
+  .sec code, .hit code { font: 500 .9em var(--mono); padding: 1px 5px; border-radius: 6px; background: var(--wash); border: 1px solid var(--line); }
+  .note { padding: 10px 14px; border-radius: 12px; border-left: 4px solid var(--marker); background: color-mix(in srgb, var(--marker) 16%, var(--paper)); }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+  .facts span { display: inline-flex; align-items: center; gap: 8px; padding: 4px 6px 4px 12px; border-radius: 999px;
+         background: var(--wash); border: 1px solid var(--line); font-size: 13px; color: var(--soft); }
+
+  .nav2 { display: flex; gap: 10px; margin-top: 16px; }
+  .nav2 a { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 14px; background: var(--paper);
+         border: 1.5px solid var(--line); text-decoration: none; color: inherit; font-weight: 650; transition: border-color .15s, transform .12s; }
+  .nav2 a:hover { border-color: var(--blue); transform: translateY(-2px); }
+  .nav2 a small { font: 500 11px var(--mono); color: var(--soft); text-transform: uppercase; letter-spacing: .06em; }
+  .nav2 a.next { text-align: right; }
+  .credit { margin: 26px 0 0; text-align: center; color: var(--soft); font-size: 12.5px; }
+
+  /* complexity pills */
+  .cx { display: inline-block; font: 700 12px var(--mono); padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+        color: var(--k); background: color-mix(in srgb, var(--k) 13%, var(--paper)); transition: filter .25s; }
+  .cx.wrapok { white-space: normal; border-radius: 12px; }
+  .c1 { --k: var(--easy); } .clog { --k: var(--blue); } .cn { --k: var(--soft); } .cnlog { --k: var(--medium); } .cbad { --k: var(--hard); }
+  body.recall .hid { cursor: pointer; }
+  body.recall .hid:not(.shown) { filter: blur(7px); user-select: none; -webkit-user-select: none; }
+  body.recall .hid.shown { animation: reveal .3s; }
+  @keyframes reveal { from { transform: scale(.94); } 60% { transform: scale(1.03); } }
+
+  /* tables */
+  .tbl { overflow-x: auto; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft);
+       padding: 9px 12px; background: var(--wash); white-space: nowrap; }
+  td { padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: middle; }
+  td:first-child { font-weight: 650; }
+  td code { white-space: pre-wrap; word-break: break-word; }
+  tbody tr:hover { background: color-mix(in srgb, var(--c, var(--blue)) 5%, transparent); }
+
+  /* code */
+  .code { margin: 0 0 10px; border-radius: 12px; overflow: hidden; background: #0d1322; color: #e6ebf5; }
+  .code figcaption { display: flex; align-items: center; gap: 10px; padding: 7px 8px 7px 14px; background: #161e33;
+        font: 500 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: #9fb0d0; }
+  .code figcaption button { margin-left: auto; padding: 3px 10px; border: 1px solid #334164; border-radius: 999px; background: none;
+        color: #cdd8ee; cursor: pointer; font: 500 11px var(--mono); }
+  .code figcaption button:hover { border-color: #8fb2ff; }
+  .code pre { margin: 0; padding: 14px 16px; overflow-x: auto; font: 500 13px/1.6 var(--mono); tab-size: 4; }
+  .code i, td code i { font-style: normal; } td code { display: inline-block; max-width: 100%; }
+  td code .k { color: var(--blue); } td code .t { color: var(--hard); } td code .n { color: var(--medium); } td code .s { color: var(--easy); } td code .c { color: var(--soft); }
+  .code .k { color: #82aaff; } .code .t { color: #ff8fa3; } .code .n { color: #f7a072; } .code .s { color: #a8dba8; } .code .c { color: #7d8aa5; }
+
+  /* pattern cards + terms */
+  .pat { margin: 0 0 12px; padding: 14px 16px; border-radius: 14px; border: 1.5px solid color-mix(in srgb, var(--c) 45%, var(--line));
+         background: color-mix(in srgb, var(--c) 5%, var(--paper)); }
+  .pat h4 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 8px; font-size: 15.5px; }
+  .pat h4 small { font: 500 11.5px var(--mono); padding: 2px 9px; border-radius: 999px; color: var(--c);
+         background: color-mix(in srgb, var(--c) 14%, var(--paper)); }
+  .use { display: flex; gap: 8px; align-items: baseline; }
+  .use b { flex: none; font: 700 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
+  dl.terms { display: grid; grid-template-columns: minmax(120px, max-content) 1fr; gap: 0; margin: 0 0 10px;
+         border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  dl.terms dt, dl.terms dd { margin: 0; padding: 9px 12px; border-top: 1px solid var(--line); }
+  dl.terms dt { font-weight: 650; background: color-mix(in srgb, var(--c) 7%, var(--paper)); }
+  dl.terms dt:first-of-type, dl.terms dt:first-of-type + dd { border-top: 0; }
+
+  /* practice questions */
+  .sec > h3 .count { margin-left: auto; width: auto; height: auto; padding: 3px 10px; border-radius: 999px; font: 700 12px var(--mono);
+         background: var(--wash); color: var(--soft); }
+  details.grp { margin-top: 8px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  details.grp summary { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 10px 14px; cursor: pointer; font-weight: 650; list-style: none; }
+  details.grp summary::-webkit-details-marker { display: none; }
+  details.grp summary::before { content: "+"; width: 10px; font: 700 13px var(--mono); color: var(--c); }
+  details.grp[open] summary::before { content: "–"; }
+  details.grp summary:hover { background: color-mix(in srgb, var(--c) 6%, transparent); }
+  details.grp summary small { font: 500 11px var(--mono); color: var(--soft); }
+  details.grp summary .n { margin-left: auto; font: 700 11.5px var(--mono); padding: 2px 9px; border-radius: 999px; background: var(--wash); color: var(--soft); }
+  details.grp.full summary .n { background: var(--easy); color: var(--paper); }
+  .qrow { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-top: 1px solid var(--line); }
+  .qrow input { flex: none; width: 18px; height: 18px; margin: 0; cursor: pointer; accent-color: var(--easy); }
+  .qrow .num { flex: none; min-width: 46px; color: var(--soft); font: 500 12px var(--mono); }
+  .qrow a { flex: 1; min-width: 0; color: inherit; text-decoration: none; }
+  .qrow a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; }
+  .qrow.solved a { text-decoration: line-through; color: var(--soft); }
+  .qrow.solved { background: color-mix(in srgb, var(--easy) 7%, transparent); }
+  .qrow .d, .qrow .tag { flex: none; font-size: 11px; font-weight: 650; border-radius: 999px; padding: 1px 8px; }
+  .qrow .d.E { color: var(--easy); background: color-mix(in srgb, var(--easy) 14%, var(--paper)); }
+  .qrow .d.M { color: var(--medium); background: color-mix(in srgb, var(--medium) 16%, var(--paper)); }
+  .qrow .d.H { color: var(--hard); background: color-mix(in srgb, var(--hard) 14%, var(--paper)); }
+  .qrow .tag { color: var(--soft); background: var(--wash); }
+  .qrow a.ans { flex: none; min-width: 0; font-size: 12px; font-weight: 650; color: var(--blue); text-decoration: none; }
+  .tile .adv { align-self: flex-start; font: 700 10px var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 1px 7px; border-radius: 999px; border: 1px solid currentColor; opacity: .85; }
+  .g-opts .syn, .fc-face b.syn { font-family: var(--mono); font-size: 13px; font-weight: 500; white-space: pre-wrap; word-break: break-word; text-align: left; }
+  #side .lbl { margin: 12px 10px 4px; font: 700 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+
+  /* big-o + search */
+  .filter { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 4px; }
+  .filter button { padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper); cursor: pointer;
+         font: 700 12px var(--mono); }
+  .filter button.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .sec h3 a { color: inherit; text-decoration: none; }
+  .sec h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .bo td:last-child { text-align: right; white-space: nowrap; }
+  .bo .cx + .cx { margin-left: 6px; }
+  .bo small { font: 500 10.5px var(--mono); color: var(--soft); margin: 0 4px 0 8px; text-transform: uppercase; }
+  .hit { display: block; width: 100%; text-align: left; margin-top: 8px; padding: 12px 16px; border-radius: 14px; cursor: pointer;
+         background: var(--paper); border: 1.5px solid var(--line); transition: border-color .15s, transform .12s; }
+  .hit:hover { border-color: var(--c); transform: translateX(3px); }
+  .hit small { display: block; margin-bottom: 3px; font: 700 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--c); }
+  mark { background: var(--marker); color: #14203a; border-radius: 3px; padding: 0 1px; }
+
+  /* ---------- quiz + flashcards ---------- */
+  dialog { border: 0; padding: 0; border-radius: 22px; background: var(--paper); color: var(--ink);
+           width: min(540px, calc(100vw - 28px)); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+  dialog::backdrop { background: rgba(10,16,30,.55); backdrop-filter: blur(4px); }
+  dialog[open] { animation: rise .3s cubic-bezier(.2,.8,.3,1); }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+  .g-head { display: flex; align-items: center; gap: 10px; padding: 16px 20px 0; }
+  .g-head select { flex: 1; min-width: 0; padding: 7px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--wash); }
+  .g-stat { font: 700 13px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--wash); white-space: nowrap; }
+  .g-close { width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--wash); cursor: pointer; font-size: 16px; }
+  .g-track { height: 5px; margin: 14px 20px 0; border-radius: 5px; background: var(--line); overflow: hidden; }
+  .g-track i { display: block; height: 100%; width: var(--w, 0%); background: var(--blue); transition: width .35s; }
+  .g-body { padding: 22px 20px 20px; }
+  .g-kicker { margin: 0; font: 500 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+  .g-cue { margin: 8px 0 18px; font-size: 21px; font-weight: 750; line-height: 1.25; text-wrap: balance; min-height: 2.5em; }
+  .g-cue.long { font-size: 17px; font-weight: 650; text-wrap: pretty; }
+  .g-opts { display: grid; gap: 9px; }
+  .g-opts button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; cursor: pointer;
+           border: 1.5px solid var(--line); border-radius: 14px; background: var(--paper); font-weight: 500; font-size: 15px;
+           transition: transform .12s, border-color .15s, background .15s; animation: pop .3s both; animation-delay: calc(var(--i) * 45ms); }
+  .g-opts button kbd { font: 700 11px var(--mono); color: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; }
+  .g-opts button:not(:disabled):hover { border-color: var(--blue); transform: translateX(4px); }
+  .g-opts button:disabled { cursor: default; }
+  .g-opts .right { border-color: var(--easy); background: color-mix(in srgb, var(--easy) 14%, var(--paper)); font-weight: 650; }
+  .g-opts .wrong { border-color: var(--hard); background: color-mix(in srgb, var(--hard) 12%, var(--paper)); animation: shake .35s; }
+  @keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+  .g-foot { display: flex; align-items: center; gap: 12px; min-height: 42px; margin-top: 16px; }
+  .g-foot p { margin: 0; flex: 1; color: var(--soft); }
+  .g-foot p b { color: var(--ink); }
+  .g-end { text-align: center; padding: 10px 0 4px; }
+  .g-end .big { font: 750 54px/1 var(--sans); margin: 6px 0; }
+  .g-end p { color: var(--soft); margin: 6px 0 18px; }
+  .fc { display: block; width: 100%; height: 260px; padding: 0; border: 0; background: none; cursor: pointer;
+        touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+  .fc-in { width: 100%; height: 100%; }
+  .fc.turn .fc-in { animation: turn .34s cubic-bezier(.2,.8,.3,1); }
+  @keyframes turn { from { transform: scaleX(0); } }
+  .fc-face { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 12px; padding: 20px; text-align: center; border-radius: 18px; border: 1.5px solid var(--line); background: var(--wash); }
+  .fc-face.rear { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, var(--paper)); }
+  .fc:not(.flip) .fc-face.rear, .fc.flip .fc-face:not(.rear) { display: none; }
+  .fc-face b { font-size: 21px; font-weight: 750; line-height: 1.25; text-wrap: balance; }
+  .fc-face.rear b { font-size: 24px; color: var(--blue); }
+  .fc-face b.long { font-size: 16px; font-weight: 650; line-height: 1.4; text-wrap: pretty; }
+  .fc-face small { font: 500 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+  .fc-acts { display: flex; gap: 10px; margin-top: 14px; }
+  .fc-acts .btn { flex: 1; min-height: 44px; }
+  .fc-acts .again { color: var(--hard); } .fc-acts .got { color: var(--easy); }
+  .fc-tip { margin: 12px 0 0; text-align: center; color: var(--soft); font-size: 12.5px; }
+  .tabs { display: none; }
+  .bit { position: fixed; width: 8px; height: 8px; border-radius: 2px; pointer-events: none; z-index: 99; }
+
+  /* ---------- phones ---------- */
+  @media (max-width: 900px) { #side { display: none; } }
+  @media (max-width: 720px) {
+    .top { padding: 10px 12px; gap: 8px 10px; }
+    .brand h1 { font-size: 15px; }
+    .brand p, .search kbd, .best { display: none; }
+    .search { flex: 1 1 80px; max-width: none; }
+    .search input { font-size: 16px; padding: 8px 12px; }
+    #play, #flash, #recall, #bigo { display: none; }
+    .btn { min-height: 40px; }
+    .meters { margin-left: 0; width: 100%; gap: 12px; }
+    .qrow { flex-wrap: wrap; gap: 6px 10px; padding: 10px 12px; }
+    .qrow a { flex: 1 1 0; min-width: 40%; }
+    details.grp summary small { order: 3; flex: 1 1 100%; padding-left: 20px; }
+    .qrow input { width: 20px; height: 20px; }
+    .meter { flex: 1; min-width: 0; }
+    #stage { padding: 14px 12px 28px; }
+    h2.view { font-size: 20px; }
+    .grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .tile { min-height: 96px; padding: 12px 12px 14px; }
+    .tile .gist { display: none; }
+    .tile .t { font-size: 15px; flex: 1; }
+    .back { display: inline-flex; align-items: center; min-height: 40px; margin: 0 0 10px; padding: 0 14px 0 10px;
+        border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper); font-weight: 500; text-decoration: none; color: inherit; }
+    .hero { padding: 16px; border-radius: 16px; }
+    .hero h2 { font-size: 24px; }
+    .hero .btn { min-height: 40px; }
+    .chips { top: -14px; }
+    .sec { padding: 14px 14px 16px; border-radius: 14px; }
+    .code pre { font-size: 12px; padding: 12px; }
+    dl.terms { grid-template-columns: 1fr; }
+    dl.terms dd { border-top: 0; padding-top: 0; }
+    dl.terms dt { background: none; padding-bottom: 2px; }
+    dl.terms dt:first-of-type + dd { border-top: 0; }
+    /* wide tables turn into stacked rows */
+    table.stack thead { display: none; }
+    table.stack tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 10px 12px; border-top: 1px solid var(--line); }
+    table.stack tr:first-child { border-top: 0; }
+    table.stack td { padding: 0; border: 0; }
+    table.stack td:first-child { flex: 1 1 50%; order: 1; }
+    table.stack td.cxc { flex: none; order: 2; }
+    table.stack td.cxc[data-l]::before { content: attr(data-l) " "; font: 500 10.5px var(--mono); color: var(--soft); text-transform: uppercase; }
+    table.stack td.wide { flex: 1 1 100%; order: 3; color: var(--soft); }
+    .qrow a.ans { flex: 0 0 100%; padding-left: 86px; }
+    table.stack td.wide[data-l]::before { content: attr(data-l) ": "; font-size: 12px; font-weight: 650; }
+    .bo td:last-child { white-space: normal; }
+    .nav2 a { padding: 10px 12px; font-size: 13.5px; }
+    .tabs { display: flex; flex: none; background: var(--paper); border-top: 1px solid var(--line);
+        padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 5; }
+    .tabs button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 50px; padding: 6px 2px;
+        border: 0; border-radius: 12px; background: none; color: var(--soft); font-size: 11px; font-weight: 500; cursor: pointer; }
+    .tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabs button.on { color: var(--blue); background: color-mix(in srgb, var(--blue) 10%, transparent); font-weight: 650; }
+    .tabs button:active { transform: scale(.95); }
+    .g-head { padding: 14px 14px 0; gap: 8px; }
+    .g-track { margin: 12px 14px 0; }
+    .g-body { padding: 18px 14px 16px; }
+    .g-cue { font-size: 19px; text-wrap: pretty; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+<script>
+  // Analytics with consent. Visitors in Europe are asked first; elsewhere it is on by default and can be switched off
+  // from the "Analytics choices" link. Never runs on localhost or a file opened from disk.
+  (() => {
+    const GA_ID = "GTM-TQP64W46";   // Google tag ID from the Analytics install snippet (a "G-…" measurement ID also works)
+    const CLARITY_ID = "zxp51d0idk";  // Microsoft Clarity project ID
+    const KEY = "dsa-analytics";      // "yes" or "no"; one answer covers every page on this site
+    const live = location.protocol === "https:" && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
+    // EU, EEA, UK and Switzerland by clock setting, including the EU's overseas regions. An unknown timezone is asked too.
+    const mustAsk = !tz || /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta)|Arctic\/|Indian\/(Reunion|Mayotte)|America\/(Cayenne|Guadeloupe|Martinique|Marigot|St_Barthelemy))/.test(tz);
+    const saved = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+    const allowed = () => saved() === "yes" || (saved() !== "no" && !mustAsk);
+    const load = src => { const s = document.createElement("script"); s.async = true; s.src = src; document.head.append(s); };
+    let running = false;
+    function start() {
+      if (running || !live) return; running = true;
+      if (GA_ID) { window.dataLayer = window.dataLayer || []; window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+        window.gtag("js", new Date());
+        if (GA_ID.startsWith("GTM-")) load("https://www.googletagmanager.com/gtm.js?id=" + GA_ID);          // as in Google's own snippet for this tag
+        else { window.gtag("config", GA_ID); load("https://www.googletagmanager.com/gtag/js?id=" + GA_ID); } }
+      if (CLARITY_ID) { window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+        load("https://www.clarity.ms/tag/" + CLARITY_ID); window.clarity("consent"); }
+    }
+    function stop() {                                  // scripts already on the page cannot be unloaded, so tell them to stop; nothing loads from the next visit
+      if (!running) return;
+      if (window.gtag) window.gtag("consent", "update", { analytics_storage: "denied" });
+      if (window.clarity) window.clarity("consent", false);
+    }
+    if (allowed()) start();
+
+    // ---- banner ----
+    let bar = null;
+    function choose(yes) { try { localStorage.setItem(KEY, yes ? "yes" : "no"); } catch {} yes ? start() : stop(); if (bar) bar.hidden = true; }
+    function ask() {
+      if (!bar) {
+        const css = document.createElement("style");
+        css.textContent = `.an-bar { position: fixed; left: 50%; translate: -50% 0; z-index: 30; display: flex; align-items: center; gap: 12px 16px; width: min(720px, calc(100vw - 24px));
+            padding: 14px 16px; border-radius: 16px; background: var(--paper, #fff); color: var(--ink, #14203a); border: 1.5px solid var(--line, #d3dcea);
+            box-shadow: 0 12px 40px rgba(0,0,0,.22); font: 400 13.5px/1.5 var(--sans, system-ui, sans-serif); }
+          .an-bar[hidden] { display: none; } .an-bar div { flex: 1; min-width: 0; } .an-bar b { display: block; font-size: 14.5px; font-weight: 750; }
+          .an-bar span { color: var(--soft, #52607a); } .an-bar i { font-style: normal; font-size: 12px; white-space: nowrap; } .an-bar p { display: flex; gap: 8px; margin: 0; flex: none; }
+          .an-bar button { padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--line, #d3dcea); background: var(--paper, #fff); color: inherit; font: inherit; font-weight: 650; cursor: pointer; }
+          .an-bar button:hover { border-color: var(--blue, #1c4fd1); }
+          @media (max-width: 600px) { .an-bar { flex-direction: column; align-items: stretch; } .an-bar button { flex: 1; min-height: 42px; } }`;
+        document.head.append(css);
+        bar = document.createElement("section"); bar.className = "an-bar"; bar.setAttribute("aria-label", "Analytics choice");
+        bar.innerHTML = `<div><b>Quick question</b><span>Can we track which topics you open? It helps us build better SQL content. Uses Google Analytics and Microsoft Clarity (clicks and scrolling).</span></div>
+          <p><button type="button" data-an="no">Nope</button><button type="button" data-an="yes">Okay</button></p>`;
+        bar.onclick = e => { const b = e.target.closest("[data-an]"); if (b) choose(b.dataset.an === "yes"); };
+        document.body.append(bar);
+      }
+      const tabs = document.querySelector("nav.tabs");                // sit above the phone tab bar where a page has one
+      bar.style.bottom = 12 + (tabs ? tabs.offsetHeight : 0) + "px"; bar.hidden = false;
+    }
+    window.analyticsChoices = ask;
+    document.addEventListener("click", e => { if (e.target.closest && e.target.closest("[data-analytics-choices]")) ask(); });
+    const first = () => { if (live && mustAsk && !saved()) ask(); };
+    document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", first) : first();
+  })();
+</script>
+</head>
+<body>
+<!-- seo:noscript:start (read by crawlers and assistants that do not run scripts; hidden in a normal browser) -->
+<noscript>
+  <h1>SQL Quick Revision</h1>
+  <p>Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.</p>
+  <h2>Topics</h2>
+  <ul><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#fundamentals">SQL &amp; Database Fundamentals</a>: Tables, rows, relationships and the five families of commands.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#syntax">SQL Syntax Fundamentals</a>: Statements, comments, names, literal values and which quote to use where.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#databases">Databases &amp; Schemas</a>: Create, inspect and change databases and table structure.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#data-types">SQL Data Types</a>: Pick the smallest type that fits, and never store money in FLOAT.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#keys">Keys &amp; Constraints</a>: Rules that keep rows unique, complete and correctly linked.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#tables-dml">Table Creation &amp; Data Manipulation</a>: CREATE, INSERT, UPDATE, DELETE and how they differ from TRUNCATE and DROP.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#select">SELECT Fundamentals</a>: The clauses of a query, and the order they really run in.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#operators">Operators &amp; Expressions</a>: Compare, combine and match values without tripping over NULL.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#aggregates">Aggregate Functions</a>: Many rows in, one number out, per group.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#joins">Joins</a>: Combine tables side by side by matching rows.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#functions">Built-in Functions</a>: The text, number, date and conversion functions you use every day.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#subqueries">Subqueries</a>: A query inside a query: in WHERE, FROM, SELECT or HAVING.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#set-operations">Set Operations</a>: Stack the results of two queries: union, intersection, difference.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#views-indexes">Views &amp; Indexes</a>: Save a query under a name, and make lookups fast.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#transactions">Transactions</a>: All of it happens, or none of it does. Plus isolation and locks.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#ctes">Common Table Expressions</a>: Name each step of a long query, and loop with recursion.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#windows">Window Functions</a>: Calculate across related rows without collapsing them.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#procedures">Stored Procedures &amp; Functions</a>: Programs that live in the database: variables, loops, cursors, errors.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#triggers-events">Triggers &amp; Scheduled Events</a>: Code that runs by itself: on a row change, or on a clock.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#access">Users, Roles &amp; Privileges</a>: Who can connect, and what they are allowed to do.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#partitions-io">Partitioning, Import &amp; Export</a>: Split a huge table into pieces, and move data in and out as files.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/#optimization">Query Optimization</a>: Find out why a query is slow, then fix it.</li></ul>
+  <h2>Related pages</h2>
+  <ul><li><a href="https://priynshuchouhn.github.io/sql-sheet/">SQL Practice Sheet</a>: Free SQL practice sheet: 250 questions under 53 patterns, 150 from LeetCode and 100 on a MySQL practice database, with LeetCode sync and spaced revision.</li><li><a href="https://priynshuchouhn.github.io/dsa-sheet/">DSA Pattern Sheet</a>: LeetCode questions grouped by data structure and pattern, with LeetCode sync.</li><li><a href="https://priynshuchouhn.github.io/dsa-quick-revision/">DSA Quick Revision</a>: Data structures and algorithms revision with Java code, Big-O tables and a quiz.</li></ul>
+  <p>This page needs JavaScript for its interactive features.</p>
+</noscript>
+<!-- seo:noscript:end -->
+<header class="top">
+  <div class="brand" id="brand">
+    <h1>SQL Quick <mark>Revision</mark></h1>
+    <p>22 topics: definitions, syntax, patterns, practice.</p>
+  </div>
+  <label class="search">
+    <input id="q" type="search" placeholder="Search anything…" aria-label="Search every topic">
+    <kbd>/</kbd>
+  </label>
+  <div class="actions">
+    <button class="btn primary" id="play">▶ Quiz me</button>
+    <button class="btn" id="flash" title="One fact per card: tap to flip, swipe to sort">Flashcards</button>
+    <button class="btn" id="recall" title="Blur definitions, syntax and code; tap one to reveal it">Hide answers</button>
+    <button class="btn" id="bigo" title="Every statement and function in one searchable list">Syntax table</button>
+    <button class="btn icon" id="theme" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
+  </div>
+  <div class="meters">
+    <span class="best" id="best" title="Best quiz streak"></span>
+    <div class="meter" id="m-rev">Revised <b></b><i></i></div>
+    <div class="meter" id="m-sol" style="--fill: var(--easy)">Solved <b></b><i></i></div>
+  </div>
+</header>
+
+<div class="shell">
+  <nav id="side" aria-label="Topics"></nav>
+  <main id="stage"></main>
+</div>
+
+<nav class="tabs" aria-label="Sections">
+  <button id="t-home" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Topics</button>
+  <button id="t-bigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7l5 5-5 5M12.5 18H19"/></svg>Syntax</button>
+  <button id="t-cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="12" height="16" rx="2"/><path d="M4 7v10"/></svg>Cards</button>
+  <button id="t-quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.5v7l5.5-3.5z"/></svg>Quiz</button>
+  <button id="t-hide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.500-6.500S21.500 12 21.500 12s-3.500 6.500-9.500 6.500S2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.8"/></svg><span>Hide</span></button>
+</nav>
+
+<dialog id="game" aria-label="Quiz">
+  <div class="g-head">
+    <select id="g-topic" aria-label="Quiz topic"></select>
+    <span class="g-stat" id="g-score" title="Score this round">0</span>
+    <span class="g-stat" id="g-streak" title="Current streak">🔥 0</span>
+    <button class="g-close" id="g-close" aria-label="Close quiz">✕</button>
+  </div>
+  <div class="g-track"><i id="g-bar"></i></div>
+  <div class="g-body" id="g-body"></div>
+</dialog>
+
+<dialog id="cards" aria-label="Flashcards">
+  <div class="g-head">
+    <select id="c-topic" aria-label="Flashcard topic"></select>
+    <span class="g-stat" id="c-count" title="Cards you knew">0/0</span>
+    <button class="g-close" id="c-close" aria-label="Close flashcards">✕</button>
+  </div>
+  <div class="g-track"><i id="c-bar"></i></div>
+  <div class="g-body" id="c-body"></div>
+</dialog>
+
+<script>
+/* Content: each topic = { id, t: title, gist, adv?: true, s: [sections] }.  Section = { h: heading, b: [blocks] }.
+   Block = one of  {p}  {ul}  {ol}  {note}  {code, cap}  {terms: [[term, definition]]}  {pat: {t, for, use, code}}
+                   {tb: {hd: [...], rows: [[...]], mono: [code columns], syn: "group in the syntax table"}}
+   In prose, **bold** and `code` are the only markup. All SQL is written for MySQL 8. */
+const SYN = ["To do this", "Write"];
+const T = [
+{ id: "fundamentals", t: "SQL & Database Fundamentals", gist: "Tables, rows, relationships and the five families of commands.", s: [
+  { h: "The words you need", b: [
+    { p: "SQL (Structured Query Language) is how you ask a **relational database** to store, change and return data. You describe the result you want, and the database works out how to get it." },
+    { terms: [
+      ["RDBMS", "Software that stores data in related tables and answers SQL, such as MySQL or PostgreSQL."],
+      ["Schema", "The blueprint of a database: its tables, columns, types and rules. In MySQL the word also means the database itself."],
+      ["Table", "A named set of data arranged in rows and columns."],
+      ["Row (record)", "One complete entry, such as a single customer."],
+      ["Column (field, attribute)", "One property that every entry has, such as a city."],
+      ["Entity", "The real-world thing a table describes, such as a customer or an order."],
+      ["Relationship", "How entries in one table connect to entries in another, usually through a foreign key."],
+      ["Metadata", "Data about data: names, types and rules rather than the values themselves."],
+      ["Query", "A request sent to the database, most often a `SELECT`."] ] } ] },
+  { h: "Table terminology", b: [
+    { terms: [
+      ["Degree", "The number of columns in a table."],
+      ["Cardinality", "The number of rows in a table."],
+      ["Empty table", "It has columns but zero rows. Its structure still exists."],
+      ["Duplicate rows", "Two or more entries with the same value in every column. A primary key prevents them."],
+      ["NULL", "A missing or unknown value. It is not zero and not an empty string."] ] },
+    { note: "Memory hook: **degree** counts columns, **cardinality** counts rows. Adding a customer changes the cardinality; adding a phone column changes the degree." } ] },
+  { h: "Types of relationships", b: [
+    { terms: [
+      ["One-to-one", "Each row matches at most one row on the other side, such as a user and their passport. Foreign key plus `UNIQUE`."],
+      ["One-to-many", "One parent row has several children, such as a customer with many orders."],
+      ["Many-to-one", "The same link read from the child’s side: many orders belong to one customer. The foreign key lives here."],
+      ["Many-to-many", "Both sides can have several matches, such as students and courses. It needs a junction table in between."],
+      ["Self-referencing", "A table that points to itself, such as an employee whose manager is also an employee."] ] },
+    { cap: "Many-to-many needs a junction table", code:
+`CREATE TABLE enrolments (
+  student_id INT,
+  course_id  INT,
+  PRIMARY KEY (student_id, course_id),
+  FOREIGN KEY (student_id) REFERENCES students (id),
+  FOREIGN KEY (course_id)  REFERENCES courses (id)
+);` } ] },
+  { h: "Types of SQL commands", b: [
+    { tb: { hd: ["Family", "What it does", "Commands"], term: true, mono: [2], rows: [
+      ["DQL", "Reads data (Data Query Language)", "SELECT"],
+      ["DML", "Changes the rows (Data Manipulation Language)", "INSERT, UPDATE, DELETE"],
+      ["DDL", "Changes the structure (Data Definition Language)", "CREATE, ALTER, DROP, TRUNCATE, RENAME"],
+      ["TCL", "Saves or undoes a group of changes (Transaction Control Language)", "START TRANSACTION, COMMIT, ROLLBACK, SAVEPOINT, RELEASE SAVEPOINT"],
+      ["DCL", "Gives or takes away access (Data Control Language)", "GRANT, REVOKE"] ] } },
+    { note: "Favourite interview trap: `TRUNCATE` is **DDL**, not DML, even though it removes rows. In MySQL, DDL commits on its own, so you cannot roll it back." } ] } ] },
+
+{ id: "syntax", t: "SQL Syntax Fundamentals", gist: "Statements, comments, names, literal values and which quote to use where.", s: [
+  { h: "Statement structure", b: [
+    { terms: [
+      ["Keyword", "A word SQL already knows, such as `SELECT` or `WHERE`. Case does not matter; uppercase is a convention."],
+      ["Clause", "One part of a command, such as `WHERE price > 500`."],
+      ["Statement", "One complete command, built from several parts."],
+      ["Statement terminator", "The semicolon `;` that marks where a command ends."],
+      ["Whitespace", "Spaces, tabs and new lines. SQL ignores the extra ones, so use them to stay readable."] ] },
+    { cap: "One statement, four clauses", code:
+`SELECT name, price        -- SELECT clause
+FROM products             -- FROM clause
+WHERE price > 500         -- WHERE clause
+ORDER BY price DESC;      -- ORDER BY clause, then the terminator` } ] },
+  { h: "Comments", b: [
+    { tb: { hd: SYN, syn: "Syntax", mono: [1], rows: [
+      ["Write a single-line comment", "-- everything after this is ignored"],
+      ["Write a multi-line comment", "/* can span\n   several lines */"],
+      ["Write an inline comment inside a statement", "SELECT name /* customer */ FROM customers;"] ] } },
+    { note: "MySQL needs a space after `--`. It also accepts `#` for single-line comments, but other databases do not." } ] },
+  { h: "Identifiers", b: [
+    { p: "An identifier is a name **you** choose. MySQL has database, table, column and alias identifiers." },
+    { ul: [
+      "Reach a column precisely with dots: `shop.customers.city` is database, table, column.",
+      "An **alias** is a temporary name for one query: `SELECT price * 2 AS double_price`.",
+      "Avoid **reserved keywords** such as `order`, `group` or `rank` as names. If you must use one, wrap it in backticks.",
+      "Stick to lowercase with underscores, such as `ordered_at`. Table names can be case-sensitive on Linux." ] } ] },
+  { h: "Literals", b: [
+    { p: "A literal is a fixed value typed straight into the query." },
+    { tb: { hd: ["Kind", "Example"], mono: [1], rows: [
+      ["Integer", "42"], ["Decimal", "99.95"], ["Floating-point", "1.5E3"], ["String", "'Delhi'"],
+      ["Date", "'2025-01-31'"], ["Time", "'18:30:00'"], ["Date-time", "'2025-01-31 18:30:00'"],
+      ["Boolean", "TRUE, FALSE  -- stored as 1 and 0"], ["Binary", "b'1010'  -- 10"], ["Hexadecimal", "0x1F  -- or X'1F'"], ["NULL", "NULL"] ] } },
+    { note: "Write dates as `YYYY-MM-DD`. A format such as 31-01-2025 is rejected or misread." } ] },
+  { h: "Quotes", b: [
+    { terms: [
+      ["Single quotes", "Go around text and date values. This is the standard, so use them by default."],
+      ["Double quotes", "MySQL reads these as text by default, but standard SQL reads them as names. Best avoided."],
+      ["Backticks", "Go around names of tables and columns in MySQL, for example when the name is a reserved word."] ] },
+    { cap: "Escaping quotes", code:
+`SELECT 'It''s here';     -- double the quote (works everywhere)
+SELECT 'It\\'s here';     -- escape character (MySQL)
+SELECT \`order\` FROM t;   -- quoted identifier, not a text value` },
+    { note: "Classic bug: `WHERE city = Delhi` fails with “unknown column”, because without quotes Delhi is read as a name." } ] } ] },
+
+{ id: "databases", t: "Databases & Schemas", gist: "Create, inspect and change databases and table structure.", s: [
+  { h: "Database commands", b: [
+    { tb: { hd: SYN, syn: "Inspect", mono: [1], rows: [
+      ["List every database", "SHOW DATABASES;"],
+      ["Create a database", "CREATE DATABASE shop;"],
+      ["Create a database only if it is missing", "CREATE DATABASE IF NOT EXISTS shop;"],
+      ["Switch to a database", "USE shop;"],
+      ["See which database you are in", "SELECT DATABASE();"],
+      ["Change a database’s default character set", "ALTER DATABASE shop CHARACTER SET utf8mb4;"],
+      ["Delete a database and everything in it", "DROP DATABASE shop;"],
+      ["Delete a database without an error if it is missing", "DROP DATABASE IF EXISTS shop;"] ] } } ] },
+  { h: "Database properties", b: [
+    { terms: [
+      ["Default character set", "Which letters and symbols new tables can store unless told otherwise. MySQL 8 picks `utf8mb4`."],
+      ["Default collation", "How new tables compare and sort text unless told otherwise."],
+      ["IF [NOT] EXISTS", "The check that makes a script safe to run twice."] ] },
+    { cap: "Set both when you create it", code:
+`CREATE DATABASE IF NOT EXISTS shop
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_0900_ai_ci;` } ] },
+  { h: "Inspecting objects", b: [
+    { tb: { hd: SYN, syn: "Inspect", mono: [1], rows: [
+      ["List the tables", "SHOW TABLES;"],
+      ["List tables and views with their type", "SHOW FULL TABLES;"],
+      ["See a table’s columns, types and keys", "DESCRIBE customers;  -- or DESC customers;"],
+      ["List the columns of a table", "SHOW COLUMNS FROM customers;"],
+      ["List columns with collation, privileges and comments", "SHOW FULL COLUMNS FROM customers;"],
+      ["Get the statement that built a table", "SHOW CREATE TABLE customers;"],
+      ["Get the statement that built a database", "SHOW CREATE DATABASE shop;"] ] } },
+    { note: "`SHOW CREATE TABLE` is the most useful one: it shows every key, constraint, engine and default in one place." } ] },
+  { h: "Table commands", b: [
+    { terms: [
+      ["CREATE TABLE", "Makes a new, empty structure for rows."],
+      ["ALTER TABLE", "Changes a structure that already exists: columns, keys, rules."],
+      ["RENAME TABLE", "Swaps the old name for a new one and keeps the data."],
+      ["TRUNCATE TABLE", "Empties everything in one go but keeps the structure."],
+      ["DROP TABLE", "Removes it completely: data and structure."] ] } ] },
+  { h: "Modifying table structure", b: [
+    { tb: { hd: SYN, syn: "Structure", mono: [1], rows: [
+      ["Add a column", "ALTER TABLE customers ADD COLUMN phone VARCHAR(15);"],
+      ["Change a column’s type or rules", "ALTER TABLE customers MODIFY COLUMN phone VARCHAR(20) NOT NULL;"],
+      ["Rename a column", "ALTER TABLE customers RENAME COLUMN phone TO mobile;"],
+      ["Remove a column", "ALTER TABLE customers DROP COLUMN mobile;"],
+      ["Move a column to another position", "ALTER TABLE customers MODIFY COLUMN city VARCHAR(50) AFTER name;"],
+      ["Rename a table", "RENAME TABLE customers TO clients;"] ] } },
+    { note: "`MODIFY` replaces the whole column definition. If the column was `NOT NULL` and you leave that out, it becomes nullable." } ] } ] },
+
+{ id: "data-types", t: "SQL Data Types", gist: "Pick the smallest type that fits, and never store money in FLOAT.", s: [
+  { h: "Integers", b: [
+    { tb: { hd: ["Type", "Bytes", "Signed range"], rows: [
+      ["`TINYINT`", "1", "−128 to 127"], ["`SMALLINT`", "2", "−32,768 to 32,767"], ["`MEDIUMINT`", "3", "about ±8.3 million"],
+      ["`INT` / `INTEGER`", "4", "about ±2.1 billion"], ["`BIGINT`", "8", "about ±9.2 × 10¹⁸"] ] } },
+    { p: "**Signed** columns allow negatives. **Unsigned** columns start at 0 and reach about twice as high, so `TINYINT UNSIGNED` goes from 0 to 255." } ] },
+  { h: "Decimals and floating point", b: [
+    { terms: [
+      ["DECIMAL / NUMERIC", "Exact numbers with a fixed count of digits after the point. The right choice for money."],
+      ["FLOAT", "4-byte approximate number, good for about 7 digits."],
+      ["DOUBLE", "8-byte approximate number, good for about 15 digits."],
+      ["Precision", "The total number of digits a value can have."],
+      ["Scale", "How many of the digits come after the decimal point."] ] },
+    { note: "`DECIMAL(10,2)` has precision 10 and scale 2, so the largest value is 99,999,999.99. `FLOAT` rounds quietly, which is why it is wrong for prices." } ] },
+  { h: "Text and binary", b: [
+    { terms: [
+      ["CHAR(n)", "Fixed-length text, up to 255 characters. Good for codes that are always the same size."],
+      ["VARCHAR(n)", "Variable-length text that uses only the space it needs. The everyday choice for names and emails."],
+      ["TEXT", "Long text such as an article, up to 65,535 bytes. Cannot have a plain default value."],
+      ["BINARY(n)", "Fixed-length raw bytes, padded to size."],
+      ["VARBINARY(n)", "Variable-length raw bytes, such as a hash."],
+      ["BLOB", "Large raw data such as a file. Usually better kept outside the database, with only its path stored."] ] } ] },
+  { h: "Bit and boolean", b: [
+    { terms: [
+      ["BIT(n)", "Stores 1 to 64 individual bits."],
+      ["BOOLEAN / BOOL", "Just another name for `TINYINT(1)` in MySQL."],
+      ["TRUE and FALSE", "Written as words but stored as 1 and 0. Any non-zero number counts as true."] ] } ] },
+  { h: "Date and time", b: [
+    { terms: [
+      ["DATE", "A calendar day only: `2025-01-31`."],
+      ["TIME", "A clock time or a duration: `18:30:00`."],
+      ["DATETIME", "Day and time exactly as you wrote it, with no time-zone conversion. Runs to the year 9999."],
+      ["TIMESTAMP", "A moment stored in UTC and shown in the session’s time zone. Ends in January 2038."],
+      ["YEAR", "Only a four-digit year, in 1 byte."] ] },
+    { note: "Use `TIMESTAMP` for “when did this happen” and `DATETIME` for “what the calendar says”, such as an appointment." } ] },
+  { h: "Special types", b: [
+    { terms: [
+      ["ENUM", "Exactly one value from a fixed list, such as small, medium or large."],
+      ["SET", "Zero or more values from a fixed list, stored together."],
+      ["JSON", "Validated nested data that you can read by path with `->` and `->>`."],
+      ["Spatial types", "Locations and shapes, such as `POINT` and `POLYGON`."] ] } ] },
+  { h: "Character sets and collations", b: [
+    { terms: [
+      ["Character set", "Which letters and symbols can be stored, and how they are turned into bytes."],
+      ["Collation", "The rules for comparing and sorting text. An ending of `_ci` means it ignores case."],
+      ["utf8mb4", "Full Unicode, including emoji. MySQL’s older `utf8` cannot store them."] ] } ] },
+  { h: "Data-type conversion", b: [
+    { terms: [
+      ["Implicit conversion", "MySQL changes the type for you, as in `'5' + 1`, which gives 6."],
+      ["Explicit conversion", "You ask for the change yourself with `CAST` or `CONVERT`."] ] },
+    { tb: { hd: SYN, syn: "Functions", mono: [1], rows: [
+      ["Turn text into a whole number", "CAST('42' AS SIGNED)"],
+      ["Turn text into an exact decimal", "CAST('42.50' AS DECIMAL(10,2))"],
+      ["Turn a date-time into a date", "CONVERT(ordered_at, DATE)"],
+      ["Change text to another character set", "CONVERT(name USING utf8mb4)"] ] } },
+    { note: "Implicit conversion can stop an index from working. If `phone` is text, compare it with `'98100'`, not with 98100." } ] } ] },
+
+{ id: "keys", t: "Keys & Constraints", gist: "Rules that keep rows unique, complete and correctly linked.", s: [
+  { h: "Keys", b: [
+    { terms: [
+      ["Super key", "Any set of columns that identifies a row, even with extra columns in it."],
+      ["Candidate key", "A minimal identifying set: remove any column and it stops being unique."],
+      ["Primary key", "The one identifier you choose for the table. Unique, never NULL, one per table."],
+      ["Alternate key", "A minimal identifier that you did not choose as the main one."],
+      ["Foreign key", "A column whose value must exist in another table (or be NULL)."],
+      ["Composite key", "A key made of two or more columns together."],
+      ["Unique key", "No repeated values, but NULLs are allowed. A table can have several."],
+      ["Natural key", "An identifier that already means something, such as an email or ISBN."],
+      ["Surrogate key", "A made-up identifier with no meaning, such as an auto-increment id."] ] },
+    { note: "In a table with `id` and a unique `email`: both are candidate keys. Choose `id` as the primary key and `email` becomes the alternate key. `(id, city)` is only a super key." } ] },
+  { h: "Constraints", b: [
+    { terms: [
+      ["UNIQUE", "Rejects a repeated value."],
+      ["NOT NULL", "Rejects a missing value."],
+      ["DEFAULT", "Fills in a value when the insert leaves the column out."],
+      ["CHECK", "Rejects a row that breaks a condition, such as a negative price. Enforced from MySQL 8.0.16."] ] },
+    { cap: "All of them in one table", code:
+`CREATE TABLE products (
+  id       INT AUTO_INCREMENT PRIMARY KEY,
+  sku      VARCHAR(20) NOT NULL UNIQUE,
+  name     VARCHAR(100) NOT NULL,
+  price    DECIMAL(10,2) NOT NULL,
+  stock    INT NOT NULL DEFAULT 0,
+  CONSTRAINT chk_price CHECK (price > 0)
+);` },
+    { note: "A `CHECK` passes when its condition is NULL. `CHECK (price > 0)` does not stop a missing price; `NOT NULL` does." } ] },
+  { h: "Referential actions", b: [
+    { p: "These decide what happens to the child rows when a parent is deleted (**ON DELETE**) or its key changes (**ON UPDATE**)." },
+    { terms: [
+      ["CASCADE", "Does the same to the children: delete the customer and their orders go too."],
+      ["SET NULL", "Keeps the children but empties their foreign key. The column must allow NULL."],
+      ["RESTRICT", "Refuses the change while children still exist."],
+      ["NO ACTION", "The default. In MySQL’s InnoDB it blocks the change just like the refusing option."] ] },
+    { cap: "Foreign key with actions", code:
+`CREATE TABLE orders (
+  id          INT AUTO_INCREMENT PRIMARY KEY,
+  customer_id INT,
+  CONSTRAINT fk_orders_customer
+    FOREIGN KEY (customer_id) REFERENCES customers (id)
+    ON DELETE SET NULL
+    ON UPDATE CASCADE
+);` } ] } ] },
+
+{ id: "tables-dml", t: "Table Creation & Data Manipulation", gist: "CREATE, INSERT, UPDATE, DELETE and how they differ from TRUNCATE and DROP.", s: [
+  { h: "Creating tables", b: [
+    { cap: "Column properties", code:
+`CREATE TABLE IF NOT EXISTS order_items (
+  id         INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  order_id   INT NOT NULL,
+  note       VARCHAR(200) NULL,
+  quantity   INT NOT NULL DEFAULT 1,
+  unit_price DECIMAL(10,2) NOT NULL,
+  -- generated column: worked out by the database
+  line_total DECIMAL(12,2) AS (quantity * unit_price) STORED
+);` },
+    { terms: [
+      ["AUTO_INCREMENT", "Hands out the next whole number for each new row. The column must be a key."],
+      ["UNSIGNED", "Drops negative numbers and doubles the positive range."],
+      ["Generated column", "Its value is worked out from the rest of the row. `VIRTUAL` is computed on read, `STORED` is saved."],
+      ["TEMPORARY TABLE", "Visible only to your session and removed when you disconnect."] ] } ] },
+  { h: "Tables from existing tables", b: [
+    { tb: { hd: SYN, syn: "Structure", mono: [1], rows: [
+      ["Copy a table’s structure with its indexes, but no rows", "CREATE TABLE orders_copy LIKE orders;"],
+      ["Create a table from a query’s result", "CREATE TABLE big_orders AS SELECT * FROM orders WHERE amount > 5000;"],
+      ["Copy the data into the new table", "INSERT INTO orders_copy SELECT * FROM orders;"],
+      ["Make a table that lasts only for this session", "CREATE TEMPORARY TABLE picks (id INT PRIMARY KEY);"] ] } },
+    { note: "`CREATE TABLE … AS SELECT` copies columns and rows but **not** the primary key, indexes or auto-increment. `LIKE` copies those (but not foreign keys)." } ] },
+  { h: "INSERT", b: [
+    { tb: { hd: SYN, syn: "Change data", mono: [1], rows: [
+      ["Insert one row", "INSERT INTO customers (name, city) VALUES ('Asha', 'Delhi');"],
+      ["Insert several rows at once", "INSERT INTO customers (name, city) VALUES ('Asha', 'Delhi'), ('Ravi', 'Pune');"],
+      ["Insert using column = value pairs", "INSERT INTO customers SET name = 'Asha', city = 'Delhi';"],
+      ["Insert the result of a query", "INSERT INTO archive (id, name) SELECT id, name FROM customers;"],
+      ["Insert a column’s default value", "INSERT INTO products (name, stock) VALUES ('Pen', DEFAULT);"],
+      ["Read the id that was just generated", "SELECT LAST_INSERT_ID();"] ] } },
+    { note: "Always name the columns. A plain `INSERT INTO t VALUES (…)` breaks as soon as someone adds a column." } ] },
+  { h: "Handling duplicate keys", b: [
+    { pat: { t: "ON DUPLICATE KEY UPDATE", for: "Upsert", use: "Insert a row, or update it if that key already exists.", code:
+`INSERT INTO wishlist (customer_id, product_id, added_at)
+VALUES (1, 25, NOW()) AS new
+ON DUPLICATE KEY UPDATE added_at = new.added_at;` } },
+    { pat: { t: "INSERT IGNORE", for: "Skip clashes", use: "Insert many rows and quietly skip the ones whose key already exists.", code:
+`INSERT IGNORE INTO wishlist (customer_id, product_id, added_at)
+VALUES (1, 25, NOW());` } },
+    { pat: { t: "REPLACE INTO", for: "Delete, then insert", use: "Overwrite the old row entirely: it is deleted and inserted again.", code:
+`REPLACE INTO settings (user_id, theme) VALUES (7, 'dark');` } },
+    { note: "`INSERT IGNORE` also hides other problems, such as bad values. `REPLACE` really deletes the old row, so it can fire cascades and lose columns you did not list." } ] },
+  { h: "UPDATE and DELETE", b: [
+    { tb: { hd: SYN, syn: "Change data", mono: [1], rows: [
+      ["Change matching rows", "UPDATE products SET price = price * 1.10 WHERE category = 'Books';"],
+      ["Change rows using another table", "UPDATE orders o JOIN customers c ON c.id = o.customer_id SET o.status = 'hold' WHERE c.city = 'Pune';"],
+      ["Delete matching rows", "DELETE FROM wishlist WHERE added_at < '2025-06-20';"],
+      ["Delete rows using another table", "DELETE o FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.city = 'Pune';"] ] } },
+    { note: "No `WHERE` means **every** row. Run the same condition as a `SELECT` first, then switch it to `UPDATE` or `DELETE`." } ] },
+  { h: "DELETE vs TRUNCATE vs DROP", b: [
+    { tb: { hd: ["", "DELETE", "TRUNCATE", "DROP"], rows: [
+      ["Removes", "Rows you pick", "All rows", "Rows and the table"],
+      ["`WHERE`", "Yes", "No", "No"],
+      ["Family", "DML", "DDL", "DDL"],
+      ["Roll back (MySQL)", "Yes", "No", "No"],
+      ["Auto-increment", "Carries on", "Starts again", "Gone"],
+      ["Fires triggers", "Yes", "No", "No"] ] } } ] },
+  { h: "Changing constraints and tables", b: [
+    { tb: { hd: SYN, syn: "Structure", mono: [1], rows: [
+      ["Add a primary key", "ALTER TABLE t ADD PRIMARY KEY (id);"],
+      ["Add a named unique constraint", "ALTER TABLE customers ADD CONSTRAINT uq_email UNIQUE (email);"],
+      ["Add a foreign key", "ALTER TABLE orders ADD CONSTRAINT fk_cust FOREIGN KEY (customer_id) REFERENCES customers (id);"],
+      ["Remove a foreign key", "ALTER TABLE orders DROP FOREIGN KEY fk_cust;"],
+      ["Remove a unique constraint", "ALTER TABLE customers DROP INDEX uq_email;"],
+      ["Remove a check constraint", "ALTER TABLE products DROP CHECK chk_price;"],
+      ["Rename a table with ALTER", "ALTER TABLE customers RENAME TO clients;"],
+      ["Convert a table’s character set and collation", "ALTER TABLE customers CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;"] ] } },
+    { note: "You cannot edit a constraint in place. To modify one, drop it and add it again." } ] } ] },
+
+{ id: "select", t: "SELECT Fundamentals", gist: "The clauses of a query, and the order they really run in.", s: [
+  { h: "Anatomy of a query", b: [
+    { cap: "Every clause, in the order you write it", code:
+`SELECT   city, COUNT(*) AS total      -- what to show
+FROM     customers                    -- where from
+WHERE    phone IS NOT NULL            -- keep these rows
+GROUP BY city                         -- make groups
+HAVING   COUNT(*) >= 2                -- keep these groups
+ORDER BY total DESC, city             -- sort
+LIMIT    5 OFFSET 0;                  -- page` },
+    { terms: [
+      ["SELECT", "Chooses which columns or expressions to return."],
+      ["FROM", "Names the table the rows come from."],
+      ["WHERE", "Filters single rows, before any grouping."],
+      ["GROUP BY", "Turns rows that share a value into one row per value."],
+      ["HAVING", "Filters groups, after grouping. It can use `COUNT` or `SUM`."],
+      ["ORDER BY", "Sorts the result. Ascending unless you write `DESC`."],
+      ["LIMIT", "Caps how many rows come back."],
+      ["OFFSET", "Skips a number of rows before returning any."] ] } ] },
+  { h: "Query processing order", b: [
+    { p: "SQL does not run top to bottom. This is the logical order:" },
+    { ol: ["`FROM`", "`JOIN` … `ON`", "`WHERE`", "`GROUP BY`", "`HAVING`", "Window functions", "`SELECT`", "`DISTINCT`", "`ORDER BY`", "`LIMIT` / `OFFSET`"] },
+    { note: "This explains most beginner errors: a `SELECT` alias does not work in `WHERE` (it does not exist yet) but does in `ORDER BY`. You also cannot filter a window function in `WHERE`; wrap it in a CTE. MySQL makes one exception and lets `GROUP BY` and `HAVING` use aliases." } ] },
+  { h: "Aliases and duplicates", b: [
+    { tb: { hd: SYN, syn: "Query", mono: [1], rows: [
+      ["Return every column", "SELECT * FROM customers;"],
+      ["Rename a column in the result", "SELECT price * 1.18 AS price_with_tax FROM products;"],
+      ["Give a column an alias without AS", "SELECT price * 1.18 price_with_tax FROM products;"],
+      ["Use an alias that contains spaces", "SELECT price AS `Final price` FROM products;"],
+      ["Remove duplicate results", "SELECT DISTINCT city FROM customers;"],
+      ["Remove duplicate pairs", "SELECT DISTINCT city, status FROM customers;"] ] } },
+    { note: "`DISTINCT` applies to the whole row, not only to the first column. NULLs count as one value." } ] },
+  { h: "Sorting, limiting and pages", b: [
+    { tb: { hd: SYN, syn: "Query", mono: [1], rows: [
+      ["Sort high to low, with a tiebreaker", "SELECT * FROM products ORDER BY price DESC, id;"],
+      ["Get the five cheapest products", "SELECT * FROM products ORDER BY price, id LIMIT 5;"],
+      ["Get page 3 with ten rows per page", "SELECT * FROM products ORDER BY id LIMIT 10 OFFSET 20;"],
+      ["Put NULLs last in an ascending sort", "SELECT * FROM customers ORDER BY phone IS NULL, phone;"] ] } },
+    { note: "Pagination formula: `OFFSET = (page − 1) × size`. Always sort by something unique, or rows can repeat or vanish between pages." } ] } ] },
+
+{ id: "operators", t: "Operators & Expressions", gist: "Compare, combine and match values without tripping over NULL.", s: [
+  { h: "Arithmetic", b: [
+    { tb: { hd: SYN, syn: "Functions", mono: [1], rows: [
+      ["Add, subtract or multiply", "SELECT 7 + 2, 7 - 2, 7 * 2;  -- 9, 5, 14"],
+      ["Divide and keep the decimals", "SELECT 7 / 2;  -- 3.5000"],
+      ["Divide and drop the decimals (integer division)", "SELECT 7 DIV 2;  -- 3"],
+      ["Get the remainder (modulo)", "SELECT 7 % 2;  -- 1, same as MOD(7, 2)"] ] } },
+    { note: "In MySQL dividing by zero in a `SELECT` gives NULL, not an error. PostgreSQL and SQL Server raise one, and there `7 / 2` is 3." } ] },
+  { h: "Comparison", b: [
+    { terms: [
+      ["=", "Equal. Returns NULL if either side is NULL."],
+      ["<> or !=", "Not equal."],
+      ["> and <", "Strictly greater or strictly less."],
+      [">= and <=", "Greater or less, with the boundary value included."],
+      ["<=>", "NULL-safe equality: two NULLs count as equal, and the answer is never NULL."] ] } ] },
+  { h: "Logic", b: [
+    { terms: [
+      ["AND", "True only when both conditions are true."],
+      ["OR", "True when at least one condition is true."],
+      ["NOT", "Flips true and false. NULL stays NULL."],
+      ["XOR", "True when exactly one of the two conditions is true."] ] },
+    { p: "**Operator precedence:** `NOT` binds first, then `AND`, then `XOR`, then `OR`. Parentheses beat all of them." },
+    { cap: "Why the parentheses matter", code:
+`-- Wrong: also returns inactive products with no stock
+SELECT * FROM products
+WHERE active = 1 AND price < 500 OR stock = 0;
+
+-- Right: active is required in both cases
+SELECT * FROM products
+WHERE active = 1 AND (price < 500 OR stock = 0);` } ] },
+  { h: "Ranges and lists", b: [
+    { tb: { hd: SYN, syn: "Query", mono: [1], rows: [
+      ["Match a range, both ends included", "WHERE price BETWEEN 500 AND 1500"],
+      ["Match values outside a range", "WHERE stock NOT BETWEEN 10 AND 50"],
+      ["Match any value in a list", "WHERE city IN ('Delhi', 'Mumbai')"],
+      ["Exclude every value in a list", "WHERE category_id NOT IN (1, 2)"],
+      ["Match a whole month of date-times", "WHERE ordered_at >= '2025-01-01' AND ordered_at < '2025-02-01'"] ] } },
+    { note: "`BETWEEN '2025-01-01' AND '2025-01-31'` misses almost all of 31 January when the column has a time. Use an inclusive start and an exclusive end." } ] },
+  { h: "Pattern matching", b: [
+    { tb: { hd: SYN, syn: "Query", mono: [1], rows: [
+      ["Text starts with A", "WHERE name LIKE 'A%'"],
+      ["Text contains Book anywhere", "WHERE name LIKE '%Book%'"],
+      ["Second letter is a", "WHERE name LIKE '_a%'"],
+      ["Text does not contain Book", "WHERE name NOT LIKE '%Book%'"],
+      ["Search for a real percent sign", "WHERE note LIKE '%50\\%%'"],
+      ["Match a regular expression", "WHERE email REGEXP '^[a-z0-9.]+@[a-z]+\\\\.com$'"],
+      ["Keep rows that have a match elsewhere", "WHERE EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id)"],
+      ["Keep rows that have no match elsewhere", "WHERE NOT EXISTS (SELECT 1 FROM orders o WHERE o.customer_id = c.id)"] ] } },
+    { terms: [["% wildcard", "Stands for any number of characters, even none."], ["_ wildcard", "Stands for exactly one character."]] } ] },
+  { h: "NULL and boolean checks", b: [
+    { terms: [
+      ["IS NULL", "The only correct test for a missing value."],
+      ["IS NOT NULL", "Keeps the rows where a value is present."],
+      ["IS TRUE", "True for any non-zero value; a missing value gives false."],
+      ["IS FALSE", "True only for zero, so a missing value does not match."] ] },
+    { note: "`phone = NULL` is never true. Any normal comparison with NULL gives NULL, and `WHERE` keeps only rows that are true. For the same reason `city <> 'Delhi'` skips customers with no city." } ] },
+  { h: "Bitwise and assignment", b: [
+    { tb: { hd: SYN, syn: "Functions", mono: [1], rows: [
+      ["Bitwise AND", "SELECT 6 & 3;  -- 2"], ["Bitwise OR", "SELECT 6 | 3;  -- 7"], ["Bitwise XOR", "SELECT 6 ^ 3;  -- 5"],
+      ["Shift bits left or right", "SELECT 1 << 3, 8 >> 2;  -- 8, 2"],
+      ["Store a value in a user variable", "SET @rate := 0.18;"] ] } },
+    { p: "`=` assigns only inside `SET` and `UPDATE … SET`; everywhere else it compares. `:=` always assigns." } ] },
+  { h: "Conditional expressions", b: [
+    { cap: "CASE: if / else inside a query", code:
+`SELECT name,
+       CASE
+         WHEN stock = 0   THEN 'out_of_stock'
+         WHEN stock <= 20 THEN 'low_stock'
+         ELSE 'in_stock'
+       END AS availability
+FROM products;` },
+    { terms: [
+      ["CASE", "Checks conditions from the top and returns the first match. Works in every database."],
+      ["IF(cond, a, b)", "MySQL’s short two-way choice."],
+      ["IFNULL(a, b)", "Returns b when a is missing. Exactly two arguments."],
+      ["COALESCE(a, b, c, …)", "Returns the first value that is not missing, from any number of arguments. Standard SQL."],
+      ["NULLIF(a, b)", "Gives a missing value when both arguments are equal. Handy to avoid dividing by zero."] ] },
+    { note: "No match and no `ELSE` means `CASE` returns NULL." } ] },
+  { h: "Filtering by type", b: [
+    { tb: { hd: ["Type", "Example"], mono: [1], rows: [
+      ["Numeric", "WHERE price >= 1000"], ["String", "WHERE city = 'Delhi'"], ["Date", "WHERE hired_on < '2024-01-01'"],
+      ["Boolean", "WHERE active = TRUE"], ["NULL", "WHERE phone IS NULL"] ] } } ] } ] },
+
+{ id: "aggregates", t: "Aggregate Functions", gist: "Many rows in, one number out, per group.", s: [
+  { h: "The functions", b: [
+    { terms: [
+      ["COUNT", "How many rows or values there are."],
+      ["SUM", "Adds the values up. Returns NULL for zero rows."],
+      ["AVG", "The mean of the values that are present."],
+      ["MIN", "The smallest value; also the earliest date or first text."],
+      ["MAX", "The largest value; also the latest date."],
+      ["GROUP_CONCAT", "Joins many values into one comma-separated string (cut at 1,024 bytes by default)."] ] },
+    { note: "Every aggregate skips NULL, except `COUNT(*)`. So `AVG(rating)` ignores unrated rows; use `AVG(COALESCE(rating, 0))` if they should count as zero." } ] },
+  { h: "Three ways to COUNT", b: [
+    { terms: [
+      ["COUNT(*)", "Every row, NULLs included."],
+      ["COUNT(column)", "Only the rows where that field has a value."],
+      ["COUNT(DISTINCT column)", "Each different value once."] ] },
+    { cap: "All three at once", code:
+`SELECT COUNT(*)             AS customers,
+       COUNT(phone)         AS with_phone,
+       COUNT(DISTINCT city) AS cities
+FROM customers;` } ] },
+  { h: "Patterns to remember", b: [
+    { pat: { t: "GROUP BY + HAVING", for: "Filter groups", use: "Find customers with at least five orders.", code:
+`SELECT customer_id, COUNT(*) AS orders
+FROM orders
+GROUP BY customer_id
+HAVING COUNT(*) >= 5;` } },
+    { pat: { t: "Conditional aggregation", for: "Several counts in one pass", use: "Show delivered and cancelled counts side by side for each customer.", code:
+`SELECT customer_id,
+       COUNT(*)                      AS total,
+       SUM(status = 'delivered')     AS delivered,
+       SUM(CASE WHEN status = 'cancelled'
+                THEN 1 ELSE 0 END)   AS cancelled
+FROM orders
+GROUP BY customer_id;` } },
+    { pat: { t: "Find duplicates", for: "Repeated values", use: "List every email that appears more than once.", code:
+`SELECT email, COUNT(*) AS times
+FROM customers
+GROUP BY email
+HAVING COUNT(*) > 1;` } },
+    { pat: { t: "Percentage of a group", for: "Rates", use: "Work out the share of payment attempts that succeeded, per method.", code:
+`SELECT method,
+       ROUND(100 * AVG(status = 'success'), 2) AS success_rate
+FROM payments
+GROUP BY method;` } },
+    { pat: { t: "Group by month", for: "Time buckets", use: "Count orders per calendar month.", code:
+`SELECT DATE_FORMAT(ordered_at, '%Y-%m') AS month, COUNT(*) AS orders
+FROM orders
+GROUP BY month
+ORDER BY month;` } } ] },
+  { h: "WHERE or HAVING?", b: [
+    { p: "`WHERE` filters rows **before** grouping; `HAVING` filters groups **after** it. If the condition does not need an aggregate, put it in `WHERE`: fewer rows to group means a faster query." },
+    { note: "Every column in `SELECT` must be in `GROUP BY` or inside an aggregate. MySQL enforces this by default (`ONLY_FULL_GROUP_BY`)." } ] } ] },
+
+{ id: "joins", t: "Joins", gist: "Combine tables side by side by matching rows.", s: [
+  { h: "Types of join", b: [
+    { terms: [
+      ["INNER JOIN", "Only the rows that match on both sides."],
+      ["LEFT JOIN", "Every row from the first table, with NULLs where the second has no match."],
+      ["RIGHT JOIN", "Every row from the second table. Most people swap the tables and avoid it."],
+      ["CROSS JOIN", "Every row paired with every row: 10 × 20 gives 200."],
+      ["SELF JOIN", "A table joined to itself under two aliases, such as employees and their managers."] ] },
+    { cap: "INNER and LEFT", code:
+`-- Orders with their customer
+SELECT o.id, c.name
+FROM orders o
+INNER JOIN customers c ON c.id = o.customer_id;
+
+-- Every customer, even those with no orders
+SELECT c.name, COUNT(o.id) AS orders
+FROM customers c
+LEFT JOIN orders o ON o.customer_id = c.id
+GROUP BY c.id, c.name;` },
+    { note: "Count `o.id`, not `*`, after a `LEFT JOIN`. `COUNT(*)` gives 1 to a customer with no orders, because the NULL row is still a row." } ] },
+  { h: "ON, USING and WHERE", b: [
+    { terms: [
+      ["ON", "Any matching condition: `ON c.id = o.customer_id`."],
+      ["USING", "A shortcut for when both columns share the same name, as in `(customer_id)`."] ] },
+    { cap: "Where the condition goes changes the answer", code:
+`-- Keeps customers with 0 delivered orders
+SELECT c.id, COUNT(o.id) AS delivered
+FROM customers c
+LEFT JOIN orders o
+       ON o.customer_id = c.id AND o.status = 'delivered'
+GROUP BY c.id;
+
+-- Loses them: WHERE throws the NULL rows away
+SELECT c.id, COUNT(o.id) AS delivered
+FROM customers c
+LEFT JOIN orders o ON o.customer_id = c.id
+WHERE o.status = 'delivered'
+GROUP BY c.id;` } ] },
+  { h: "Patterns to remember", b: [
+    { pat: { t: "Anti-join", for: "LEFT JOIN … IS NULL", use: "Find customers who have never placed an order.", code:
+`SELECT c.*
+FROM customers c
+LEFT JOIN orders o ON o.customer_id = c.id
+WHERE o.id IS NULL;` } },
+    { pat: { t: "Self join", for: "Compare rows in one table", use: "Find employees who earn more than their manager.", code:
+`SELECT e.name
+FROM employees e
+JOIN employees m ON m.id = e.manager_id
+WHERE e.salary > m.salary;` } },
+    { pat: { t: "Aggregate before joining", for: "Avoid double counting", use: "Show each order’s item total and its payments total without multiplying either.", code:
+`SELECT o.id, i.sales, COALESCE(p.paid, 0) AS paid
+FROM orders o
+JOIN (SELECT order_id, SUM(quantity * unit_price) AS sales
+      FROM order_items GROUP BY order_id) i ON i.order_id = o.id
+LEFT JOIN (SELECT order_id, SUM(amount) AS paid
+           FROM payments WHERE status = 'success'
+           GROUP BY order_id) p ON p.order_id = o.id;` } },
+    { pat: { t: "CROSS JOIN for a full grid", for: "Every combination", use: "Show every student against every subject, even where no exam was taken.", code:
+`SELECT s.id, sub.name, COUNT(e.subject) AS exams
+FROM students s
+CROSS JOIN subjects sub
+LEFT JOIN exams e ON e.student_id = s.id AND e.subject = sub.name
+GROUP BY s.id, sub.name;` } },
+    { note: "**Fan-out:** joining one order to 3 items and 2 payments makes 6 rows, so both sums come out too big. Sum each table on its own first." },
+    { note: "MySQL has no `FULL OUTER JOIN`. Combine a `LEFT JOIN` and a `RIGHT JOIN` with `UNION`." } ] } ] },
+{ id: "functions", t: "Built-in Functions", gist: "The text, number, date and conversion functions you use every day.", s: [
+  { h: "String functions", b: [
+    { tb: { hd: SYN, syn: "Functions", mono: [1], rows: [
+      ["Join pieces of text", "CONCAT('Hi ', name)"],
+      ["Make text lowercase", "LOWER(email)"],
+      ["Make text uppercase", "UPPER(city)"],
+      ["Get the length in bytes", "LENGTH(name)"],
+      ["Get the length in characters", "CHAR_LENGTH(name)"],
+      ["Remove spaces from both ends", "TRIM(name)"],
+      ["Take 3 characters from the start", "SUBSTRING(name, 1, 3)"],
+      ["Find the position of some text", "LOCATE('@', email)"],
+      ["Swap one piece of text for another", "REPLACE(phone, '-', '')"],
+      ["Get everything after the @", "SUBSTRING_INDEX(email, '@', -1)"] ] } },
+    { note: "Positions start at **1**, not 0. `LENGTH('é')` is 2 because it counts bytes; `CHAR_LENGTH` gives 1. `CONCAT` returns NULL if any part is NULL; `CONCAT_WS` skips the missing parts." } ] },
+  { h: "Numeric functions", b: [
+    { tb: { hd: SYN, syn: "Functions", mono: [1], rows: [
+      ["Drop the minus sign", "ABS(-7)  -- 7"],
+      ["Round to 2 decimals", "ROUND(3.14159, 2)  -- 3.14"],
+      ["Round up to a whole number", "CEIL(4.1)  -- 5"],
+      ["Round down to a whole number", "FLOOR(4.9)  -- 4"],
+      ["Cut off decimals without rounding", "TRUNCATE(4.987, 2)  -- 4.98"],
+      ["Get a remainder with a function", "MOD(7, 3)  -- 1"],
+      ["Raise to a power", "POWER(2, 10)  -- 1024"],
+      ["Take a square root", "SQRT(49)  -- 7"] ] } },
+    { note: "Watch the negatives: `FLOOR(-4.1)` is −5, while `TRUNCATE(-4.1, 0)` is −4." } ] },
+  { h: "Date and time functions", b: [
+    { tb: { hd: SYN, syn: "Functions", mono: [1], rows: [
+      ["Get today’s date", "CURDATE()"],
+      ["Get the current date and time", "NOW()"],
+      ["Pull the year out of a date", "YEAR(ordered_at)"],
+      ["Pull the month number out of a date", "MONTH(ordered_at)"],
+      ["Pull the day of the month out of a date", "DAY(ordered_at)"],
+      ["Count the days between two dates", "DATEDIFF('2025-01-31', '2025-01-01')  -- 30"],
+      ["Show a date as text in your format", "DATE_FORMAT(ordered_at, '%d %b %Y')  -- 31 Jan 2025"],
+      ["Read a date from text", "STR_TO_DATE('31/01/2025', '%d/%m/%Y')"],
+      ["Add days to a date", "DATE_ADD(ordered_at, INTERVAL 7 DAY)"],
+      ["Get the difference in hours", "TIMESTAMPDIFF(HOUR, started_at, ended_at)"] ] } },
+    { note: "`DATEDIFF(a, b)` is a − b, and ignores the time. `TIMESTAMPDIFF(unit, a, b)` is the other way round: b − a." } ] },
+  { h: "Conversion functions", b: [
+    { terms: [
+      ["CAST(x AS type)", "Standard way to change a type, understood by every database."],
+      ["CONVERT(x, type)", "MySQL’s own form of the same thing. With `USING` it changes the character set instead."] ] },
+    { note: "The valid targets are `SIGNED`, `UNSIGNED`, `DECIMAL`, `CHAR`, `DATE`, `DATETIME`, `TIME`, `JSON` and a few more. `CAST(x AS INT)` is an error in MySQL." } ] },
+  { h: "Functions and indexes", b: [
+    { cap: "Keep the column bare in WHERE", code:
+`-- Slow: the function hides the column from its index
+SELECT * FROM orders WHERE YEAR(ordered_at) = 2025;
+
+-- Fast: same rows, and the index works
+SELECT * FROM orders
+WHERE ordered_at >= '2025-01-01' AND ordered_at < '2026-01-01';` } ] } ] },
+
+{ id: "subqueries", t: "Subqueries", gist: "A query inside a query: in WHERE, FROM, SELECT or HAVING.", s: [
+  { h: "Fundamentals", b: [
+    { terms: [
+      ["Outer query", "The main one, which uses the result of the other."],
+      ["Inner query", "The one in brackets, which feeds the main one."],
+      ["Nested query", "Queries inside queries, several levels deep."],
+      ["Scalar subquery", "Returns a single value, so it works with `=`, `>` or `<`."],
+      ["Correlated subquery", "Uses a column from the main query, so logically it runs once per row."] ] },
+    { cap: "Correlated: compare with your own group", code:
+`-- Products priced above their category's average
+SELECT p.name, p.price
+FROM products p
+WHERE p.price > (SELECT AVG(x.price)
+                 FROM products x
+                 WHERE x.category = p.category);` } ] },
+  { h: "Many-row operators", b: [
+    { terms: [
+      ["IN", "True if the value equals at least one result."],
+      ["NOT IN", "True if the value equals none of the results. Breaks when one of them is NULL."],
+      ["> ANY", "Bigger than at least one result, so bigger than the smallest."],
+      ["> ALL", "Bigger than every result, so bigger than the largest. True when there are no results."] ] },
+    { note: "**The NOT IN trap:** if the subquery returns even one NULL, `NOT IN` returns no rows at all. Use `NOT EXISTS`, or filter with `WHERE col IS NOT NULL`." } ] },
+  { h: "EXISTS", b: [
+    { terms: [
+      ["EXISTS", "True as soon as the subquery finds one row. Its values do not matter."],
+      ["NOT EXISTS", "True when the subquery finds nothing. Safe with NULLs."] ] },
+    { cap: "Bought product 1 but never product 2", code:
+`SELECT c.id, c.name
+FROM customers c
+WHERE EXISTS (SELECT 1 FROM orders o
+              JOIN order_items i ON i.order_id = o.id
+              WHERE o.customer_id = c.id AND i.product_id = 1)
+  AND NOT EXISTS (SELECT 1 FROM orders o
+              JOIN order_items i ON i.order_id = o.id
+              WHERE o.customer_id = c.id AND i.product_id = 2);` } ] },
+  { h: "Where a subquery can go", b: [
+    { cap: "SELECT, FROM, WHERE and HAVING", code:
+`-- In SELECT: one value per row
+SELECT name, (SELECT COUNT(*) FROM orders o
+              WHERE o.customer_id = c.id) AS orders
+FROM customers c;
+
+-- In FROM: a derived table, which must have an alias
+SELECT AVG(total) FROM
+  (SELECT customer_id, SUM(amount) AS total
+   FROM orders GROUP BY customer_id) t;
+
+-- In WHERE: filter rows
+SELECT * FROM products
+WHERE price > (SELECT AVG(price) FROM products);
+
+-- In HAVING: filter groups
+SELECT department_id, AVG(salary) FROM employees
+GROUP BY department_id
+HAVING AVG(salary) > (SELECT AVG(salary) FROM employees);` } ] },
+  { h: "Patterns to remember", b: [
+    { pat: { t: "Second-highest value", for: "MAX below MAX", use: "Get the second-highest salary, or NULL if there is none.", code:
+`SELECT MAX(salary) AS second_highest
+FROM employees
+WHERE salary < (SELECT MAX(salary) FROM employees);` } },
+    { pat: { t: "Best row per group", for: "Tuple IN", use: "Find the highest-paid people in each department, ties included, without window functions.", code:
+`SELECT *
+FROM employees
+WHERE (department_id, salary) IN
+      (SELECT department_id, MAX(salary)
+       FROM employees GROUP BY department_id);` } } ] } ] },
+
+{ id: "set-operations", t: "Set Operations", gist: "Stack the results of two queries: union, intersection, difference.", s: [
+  { h: "The operators", b: [
+    { terms: [
+      ["UNION", "Rows from either query, with duplicates removed."],
+      ["UNION ALL", "Rows from both queries, duplicates kept. Faster, because nothing has to be compared."],
+      ["INTERSECT", "Only the rows that both queries return."],
+      ["EXCEPT", "Rows from the first query that the second does not return."],
+      ["INTERSECT ALL / EXCEPT ALL", "The same two operators, but repeated rows are counted instead of merged."] ] },
+    { cap: "Delhi customers, plus anyone with an order", code:
+`SELECT id FROM customers WHERE city = 'Delhi'
+UNION
+SELECT customer_id FROM orders;` },
+    { note: "`INTERSECT` and `EXCEPT` need MySQL 8.0.31 or later. On older versions use `IN` / `EXISTS` and `NOT EXISTS`. Oracle’s older name for `EXCEPT` is `MINUS`." } ] },
+  { h: "Rules", b: [
+    { ul: [
+      "Both queries must return the **same number of columns**, in the same order.",
+      "Column names come from the **first** query.",
+      "`ORDER BY` at the very end sorts the combined result.",
+      "Joins add **columns** side by side; set operations add **rows** underneath." ] } ] },
+  { h: "Patterns to remember", b: [
+    { pat: { t: "Unpivot with UNION ALL", for: "Columns to rows", use: "Turn store1, store2 and store3 columns into one row per store.", code:
+`SELECT product_id, 'store1' AS store, store1 AS price
+FROM products WHERE store1 IS NOT NULL
+UNION ALL
+SELECT product_id, 'store2', store2
+FROM products WHERE store2 IS NOT NULL;` } },
+    { pat: { t: "Merge both sides of a pair", for: "Friend lists", use: "Count friends when each friendship is stored only once, as (a, b).", code:
+`SELECT id, COUNT(*) AS friends
+FROM (SELECT requester_id AS id FROM friendships
+      UNION ALL
+      SELECT accepter_id FROM friendships) t
+GROUP BY id;` } } ] } ] },
+
+{ id: "views-indexes", t: "Views & Indexes", gist: "Save a query under a name, and make lookups fast.", s: [
+  { h: "Views", b: [
+    { p: "A view is a **saved query** that you use like a table. It stores no data of its own, so it is always up to date." },
+    { tb: { hd: SYN, syn: "Structure", mono: [1], rows: [
+      ["Create a view", "CREATE VIEW delhi_customers AS SELECT id, name, city FROM customers WHERE city = 'Delhi';"],
+      ["Create a view or overwrite the old one", "CREATE OR REPLACE VIEW delhi_customers AS SELECT id, name, city FROM customers WHERE city = 'Delhi';"],
+      ["Change the query of an existing view", "ALTER VIEW delhi_customers AS SELECT id, city FROM customers WHERE city = 'Delhi';"],
+      ["Delete a view", "DROP VIEW IF EXISTS delhi_customers;"],
+      ["Stop writes that would fall outside the view", "CREATE VIEW v AS SELECT * FROM customers WHERE city = 'Delhi' WITH CHECK OPTION;"] ] } },
+    { note: "You can update rows through a simple view. It becomes read-only once it uses `GROUP BY`, `DISTINCT`, an aggregate or `UNION`." } ] },
+  { h: "Indexes", b: [
+    { p: "An index is a sorted structure (a B+ tree) that finds rows without reading the whole table: O(log n) instead of O(n)." },
+    { terms: [
+      ["Primary index", "The table’s rows are stored inside it (clustered), sorted by their main identifier."],
+      ["Unique index", "Speeds up lookups and also rejects repeated values."],
+      ["Single-column index", "Covers just one field."],
+      ["Composite index", "Covers several columns, in a chosen order."],
+      ["Covering index", "Holds every column the query needs, so the table is not read at all."] ] },
+    { tb: { hd: SYN, syn: "Structure", mono: [1], rows: [
+      ["Index one column", "CREATE INDEX idx_city ON customers (city);"],
+      ["Index two columns together", "CREATE INDEX idx_cust_date ON orders (customer_id, ordered_at);"],
+      ["Create an index that also blocks repeats", "CREATE UNIQUE INDEX uq_email ON customers (email);"],
+      ["Remove an index", "DROP INDEX idx_city ON customers;"],
+      ["List a table’s indexes", "SHOW INDEX FROM customers;"] ] } } ] },
+  { h: "Leftmost prefix rule", b: [
+    { p: "An index on `(a, b, c)` is sorted by a, then b, then c, like a phone book by surname and then first name." },
+    { tb: { hd: ["Condition", "Uses the index?"], rows: [
+      ["`a = 1`", "Yes"], ["`a = 1 AND b = 2`", "Yes"], ["`b = 2`", "No, the first column is missing"], ["`a = 1 AND c = 3`", "Only for `a`"], ["`a > 1 AND b = 2`", "Only for `a`, a range stops it"] ] } },
+    { note: "Indexes are not free: each one takes space and slows `INSERT`, `UPDATE` and `DELETE`. Index what you filter, join and sort on." } ] } ] },
+
+{ id: "transactions", t: "Transactions", gist: "All of it happens, or none of it does. Plus isolation and locks.", s: [
+  { h: "Commands", b: [
+    { tb: { hd: SYN, syn: "Transactions", mono: [1], rows: [
+      ["Begin a transaction", "START TRANSACTION;  -- or BEGIN;"],
+      ["Save the changes for good", "COMMIT;"],
+      ["Undo every change since the start", "ROLLBACK;"],
+      ["Mark a point you can return to", "SAVEPOINT before_items;"],
+      ["Undo back to a marked point only", "ROLLBACK TO SAVEPOINT before_items;"],
+      ["Forget a marked point", "RELEASE SAVEPOINT before_items;"] ] } },
+    { cap: "Move money safely", code:
+`START TRANSACTION;
+UPDATE accounts SET balance = balance - 500 WHERE id = 1;
+UPDATE accounts SET balance = balance + 500 WHERE id = 2;
+COMMIT;   -- or ROLLBACK if anything looked wrong` },
+    { note: "MySQL runs with autocommit on, so each statement outside a transaction is saved immediately. DDL such as `CREATE TABLE` commits whatever is open." } ] },
+  { h: "ACID", b: [
+    { terms: [
+      ["Atomicity", "Everything succeeds or everything is undone."],
+      ["Consistency", "Every rule and constraint holds before and after."],
+      ["Isolation", "Transactions running at the same time do not disturb each other."],
+      ["Durability", "Once committed, the change survives a crash."] ] } ] },
+  { h: "Concurrency problems", b: [
+    { terms: [
+      ["Dirty read", "You read a change that another transaction has not committed, and may still undo."],
+      ["Non-repeatable read", "You read the same row twice and get different values."],
+      ["Phantom read", "You run the same query twice and new rows appear."],
+      ["Lost update", "Two transactions read, change and write the same row, and one overwrites the other."] ] } ] },
+  { h: "Isolation levels", b: [
+    { tb: { hd: ["Level", "Dirty", "Non-repeatable", "Phantom"], rows: [
+      ["READ UNCOMMITTED", "Possible", "Possible", "Possible"],
+      ["READ COMMITTED", "No", "Possible", "Possible"],
+      ["REPEATABLE READ (MySQL’s default)", "No", "No", "Possible by the standard; InnoDB prevents most"],
+      ["SERIALIZABLE", "No", "No", "No"] ] } },
+    { p: "Going down the table is safer but lets fewer transactions run at once. Set it with `SET TRANSACTION ISOLATION LEVEL READ COMMITTED;`." } ] },
+  { h: "Locks and deadlocks", b: [
+    { terms: [
+      ["Shared lock", "Others may read the row but not change it: `SELECT … FOR SHARE`."],
+      ["Exclusive lock", "Nobody else may change or lock the row: `SELECT … FOR UPDATE`."],
+      ["Deadlock", "Two transactions each wait for a lock the other holds. MySQL cancels one of them."] ] },
+    { ul: ["Avoid deadlocks: lock rows in the **same order** everywhere, keep transactions **short**, and be ready to **retry**."] },
+    { pat: { t: "Conditional update", for: "Stop overselling", use: "Two buyers want the last two units, and only one of them may get them.", code:
+`UPDATE products
+SET stock = stock - 2
+WHERE id = 1 AND stock >= 2;
+-- 1 row changed: COMMIT.  0 rows changed: ROLLBACK.` } } ] } ] },
+
+{ id: "ctes", t: "Common Table Expressions", gist: "Name each step of a long query, and loop with recursion.", adv: true, s: [
+  { h: "WITH", b: [
+    { p: "A CTE is a named result that exists only for one statement. It does the job of a subquery but reads from top to bottom." },
+    { cap: "Two steps, each with a name", code:
+`WITH totals AS (
+  SELECT customer_id, SUM(amount) AS total
+  FROM orders
+  GROUP BY customer_id
+), average AS (
+  SELECT AVG(total) AS avg_total FROM totals
+)
+SELECT t.customer_id, t.total
+FROM totals t
+CROSS JOIN average a
+WHERE t.total > a.avg_total;` },
+    { terms: [
+      ["CTE", "A named, temporary result defined with `WITH`, usable several times in one statement."],
+      ["Derived table", "A subquery in `FROM`. It can be used only once, where it is written."],
+      ["Temporary table", "Really stored, and lasts for the whole session."] ] } ] },
+  { h: "WITH RECURSIVE", b: [
+    { p: "A recursive CTE has two parts joined by `UNION ALL`: an **anchor** that gives the first rows, and a **recursive part** that reads the previous rows. It stops when a round adds nothing." },
+    { pat: { t: "Number or date series", for: "Fill gaps", use: "Generate every number from 1 to 10 without a table.", code:
+`WITH RECURSIVE nums AS (
+  SELECT 1 AS n
+  UNION ALL
+  SELECT n + 1 FROM nums WHERE n < 10
+)
+SELECT n FROM nums;` } },
+    { pat: { t: "Walk a hierarchy", for: "Trees", use: "List everyone under a manager, at every level, with their depth.", code:
+`WITH RECURSIVE team AS (
+  SELECT id, name, 0 AS depth
+  FROM employees WHERE id = 1
+  UNION ALL
+  SELECT e.id, e.name, t.depth + 1
+  FROM employees e
+  JOIN team t ON e.manager_id = t.id
+)
+SELECT * FROM team;` } },
+    { note: "Forget the stopping condition and MySQL gives up after 1,000 rounds (`cte_max_recursion_depth`)." } ] } ] },
+
+{ id: "windows", t: "Window Functions", gist: "Calculate across related rows without collapsing them.", adv: true, s: [
+  { h: "Syntax", b: [
+    { p: "`GROUP BY` squeezes a group into one row. A window function keeps **every row** and adds the calculation beside it." },
+    { terms: [
+      ["OVER", "Marks the function as a window function and holds its rules."],
+      ["PARTITION BY", "Splits the rows into groups; the calculation restarts in each one."],
+      ["ORDER BY (in a window)", "Sorts the rows inside each group."],
+      ["WINDOW", "Gives a set of `OVER` rules a name, so you can use it more than once."] ] },
+    { cap: "A named window", code:
+`SELECT name, department_id, salary,
+       RANK()      OVER w AS rnk,
+       LAG(salary) OVER w AS next_higher_salary
+FROM employees
+WINDOW w AS (PARTITION BY department_id ORDER BY salary DESC);` } ] },
+  { h: "Ranking functions", b: [
+    { terms: [
+      ["ROW_NUMBER()", "1, 2, 3, 4: always different, even for ties."],
+      ["RANK()", "1, 2, 2, 4: ties share a place and leave a gap."],
+      ["DENSE_RANK()", "1, 2, 2, 3: ties share a place with no gap."],
+      ["NTILE(n)", "Deals the rows into n roughly equal buckets."] ] },
+    { note: "“Top 3 salaries, ties included” means `DENSE_RANK`. “Exactly one row per customer” means `ROW_NUMBER`." } ] },
+  { h: "Value and distribution functions", b: [
+    { terms: [
+      ["LAG()", "The value from an earlier row, one back by default."],
+      ["LEAD()", "The value from a later row, one ahead by default."],
+      ["FIRST_VALUE()", "What the frame’s opening row holds."],
+      ["LAST_VALUE()", "What the frame’s final row holds, which by default is the current row."],
+      ["NTH_VALUE()", "What the row at a position you choose holds."],
+      ["PERCENT_RANK()", "Position as a fraction from 0 to 1: (rank − 1) / (rows − 1)."],
+      ["CUME_DIST()", "The fraction of rows at or before this one."] ] } ] },
+  { h: "Aggregate windows and frames", b: [
+    { p: "`SUM`, `AVG`, `COUNT`, `MIN` and `MAX` all work with `OVER`. The **frame** says which rows around the current one to include." },
+    { tb: { hd: ["Frame", "Rows included"], mono: [0], rows: [
+      ["ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW", "From the first row up to this one: a running total"],
+      ["ROWS BETWEEN 6 PRECEDING AND CURRENT ROW", "This row and the 6 before it: a 7-row moving average"],
+      ["ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING", "The whole partition"] ] } },
+    { note: "With an `ORDER BY` and no frame, the default is `RANGE … CURRENT ROW`, which includes **ties**: rows with equal order values get the same running total. Write `ROWS` to avoid the surprise." } ] },
+  { h: "Patterns to remember", b: [
+    { pat: { t: "Top N per group", for: "Rank, then filter", use: "Find the three highest salary levels in each department.", code:
+`WITH ranked AS (
+  SELECT name, department_id, salary,
+         DENSE_RANK() OVER (PARTITION BY department_id
+                            ORDER BY salary DESC) AS rnk
+  FROM employees
+)
+SELECT * FROM ranked WHERE rnk <= 3;` } },
+    { pat: { t: "Latest row per group", for: "ROW_NUMBER = 1", use: "Return each customer’s most recent order, exactly one per customer.", code:
+`WITH latest AS (
+  SELECT o.*, ROW_NUMBER() OVER (PARTITION BY customer_id
+                                 ORDER BY ordered_at DESC, id DESC) AS rn
+  FROM orders o
+)
+SELECT * FROM latest WHERE rn = 1;` } },
+    { pat: { t: "Running total", for: "SUM with ROWS", use: "Show how much each customer had spent up to every order.", code:
+`SELECT customer_id, ordered_at, amount,
+       SUM(amount) OVER (PARTITION BY customer_id
+                         ORDER BY ordered_at, id
+                         ROWS UNBOUNDED PRECEDING) AS running
+FROM orders;` } },
+    { pat: { t: "Compare with the previous row", for: "LAG", use: "Show how each day’s sales changed from the day before.", code:
+`SELECT day, sales,
+       sales - LAG(sales) OVER (ORDER BY day) AS change_from_yesterday
+FROM daily_sales;` } },
+    { pat: { t: "Gaps and islands", for: "Streaks", use: "Find runs of consecutive login days for each user.", code:
+`-- In a streak, day minus row number stays the same
+WITH g AS (
+  SELECT user_id, day,
+         DATE_SUB(day, INTERVAL ROW_NUMBER() OVER
+           (PARTITION BY user_id ORDER BY day) DAY) AS grp
+  FROM logins
+)
+SELECT user_id, MIN(day) AS start_day, COUNT(*) AS days
+FROM g
+GROUP BY user_id, grp;` } } ] } ] },
+
+{ id: "procedures", t: "Stored Procedures & Functions", gist: "Programs that live in the database: variables, loops, cursors, errors.", adv: true, s: [
+  { h: "Procedure commands", b: [
+    { cap: "Create and call", code:
+`DELIMITER //
+CREATE PROCEDURE city_count(IN p_city VARCHAR(50), OUT p_total INT)
+BEGIN
+  SELECT COUNT(*) INTO p_total
+  FROM customers
+  WHERE city = p_city;
+END //
+DELIMITER ;
+
+CALL city_count('Delhi', @n);
+SELECT @n;` },
+    { tb: { hd: SYN, syn: "Programs", mono: [1], rows: [
+      ["Run a stored procedure", "CALL city_count('Delhi', @n);"],
+      ["Change a procedure’s comment or security", "ALTER PROCEDURE city_count COMMENT 'Customers in a city';"],
+      ["Delete a stored procedure", "DROP PROCEDURE IF EXISTS city_count;"] ] } },
+    { note: "`DELIMITER` belongs to the mysql client, not to SQL. It stops the client from sending your procedure at the first `;`. `ALTER PROCEDURE` cannot change the body: drop it and create it again." } ] },
+  { h: "Parameters and variables", b: [
+    { terms: [
+      ["IN", "Passes a value into the procedure. The default."],
+      ["OUT", "Passes a value back to the caller."],
+      ["INOUT", "Goes in with a value and comes back changed."],
+      ["DECLARE", "Creates a local variable. Must come first inside `BEGIN … END`."],
+      ["SET", "Gives a variable a value."],
+      ["SELECT … INTO", "Puts a query’s single-row result into variables."],
+      ["Local variable", "Has no @ and exists only inside its block."],
+      ["User variable", "Starts with @ and lasts for the whole session."] ] } ] },
+  { h: "Blocks, conditions and loops", b: [
+    { cap: "IF … ELSEIF … ELSE", code:
+`IF v_total >= 10000 THEN
+  SET v_tier = 'gold';
+ELSEIF v_total >= 5000 THEN
+  SET v_tier = 'silver';
+ELSE
+  SET v_tier = 'basic';
+END IF;` },
+    { terms: [
+      ["BEGIN … END", "Groups several statements into one block."],
+      ["CASE (in a program)", "Picks one of several branches. No match and no `ELSE` is an error here."],
+      ["WHILE", "Checks first, so it may run zero times."],
+      ["REPEAT … UNTIL", "Checks last, so it always runs at least once."],
+      ["LOOP", "Repeats forever until you leave it."],
+      ["LEAVE", "Exits a labelled block or loop, like `break`."],
+      ["ITERATE", "Jumps to the next round, like `continue`."] ] },
+    { cap: "A labelled LOOP", code:
+`count_up: LOOP
+  SET i = i + 1;
+  IF i = 3 THEN ITERATE count_up; END IF;   -- skip 3
+  IF i > 5 THEN LEAVE count_up; END IF;     -- stop
+END LOOP;` } ] },
+  { h: "Cursors", b: [
+    { p: "A cursor reads a query’s result **one row at a time**: `DECLARE CURSOR`, `OPEN`, `FETCH`, `CLOSE`." },
+    { cap: "The full cursor skeleton", code:
+`DECLARE done INT DEFAULT 0;
+DECLARE v_id INT;
+DECLARE cur CURSOR FOR SELECT id FROM customers;
+DECLARE CONTINUE HANDLER FOR NOT FOUND SET done = 1;
+
+OPEN cur;
+read_rows: LOOP
+  FETCH cur INTO v_id;
+  IF done THEN LEAVE read_rows; END IF;
+  -- work with v_id here
+END LOOP;
+CLOSE cur;` },
+    { note: "The order is fixed: variables, then cursors, then handlers. Use a cursor only when a normal query cannot do the job; it is much slower." } ] },
+  { h: "Error handling", b: [
+    { terms: [
+      ["CONTINUE handler", "Deals with the error, then carries on with the next statement."],
+      ["EXIT handler", "Deals with the error, then leaves the block."],
+      ["SIGNAL", "Raises your own error."],
+      ["RESIGNAL", "Passes the caught error on to the caller."],
+      ["GET DIAGNOSTICS", "Reads the details of the last error, such as its message."] ] },
+    { cap: "Roll back on any error", code:
+`DECLARE EXIT HANDLER FOR SQLEXCEPTION
+BEGIN
+  ROLLBACK;
+  RESIGNAL;
+END;
+
+-- raise your own
+SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Not enough stock';` } ] },
+  { h: "Stored functions", b: [
+    { cap: "Returns one value, so it works inside a query", code:
+`CREATE FUNCTION with_tax(p DECIMAL(10,2))
+RETURNS DECIMAL(10,2) DETERMINISTIC
+RETURN ROUND(p * 1.18, 2);
+
+SELECT name, with_tax(price) FROM products;` },
+    { tb: { hd: ["", "Procedure", "Function"], rows: [
+      ["How to run it", "`CALL`", "Inside any expression"],
+      ["Returns", "Nothing, or several `OUT` values and result sets", "Exactly one value"],
+      ["Transactions", "Allowed", "Not allowed"] ] } } ] } ] },
+
+{ id: "triggers-events", t: "Triggers & Scheduled Events", gist: "Code that runs by itself: on a row change, or on a clock.", adv: true, s: [
+  { h: "Triggers", b: [
+    { p: "A trigger runs automatically for **each row** that an `INSERT`, `UPDATE` or `DELETE` touches." },
+    { terms: [
+      ["BEFORE trigger", "Runs ahead of the change, so it can fix or reject the new values."],
+      ["AFTER trigger", "Runs once the change is made. Good for logs and totals."],
+      ["NEW", "The row as it will be. Available for insert and update."],
+      ["OLD", "The row as it was. Available for update and delete."] ] },
+    { cap: "Log every price change", code:
+`CREATE TRIGGER trg_price_log
+AFTER UPDATE ON products
+FOR EACH ROW
+INSERT INTO price_log (product_id, old_price, new_price, changed_at)
+VALUES (OLD.id, OLD.price, NEW.price, NOW());` },
+    { tb: { hd: SYN, syn: "Programs", mono: [1], rows: [
+      ["List the triggers", "SHOW TRIGGERS;"],
+      ["See how a trigger was created", "SHOW CREATE TRIGGER trg_price_log;"],
+      ["Delete a trigger", "DROP TRIGGER IF EXISTS trg_price_log;"] ] } },
+    { note: "Triggers are invisible to whoever runs the statement, so they are easy to forget when debugging. `TRUNCATE` and cascading foreign keys do not fire them." } ] },
+  { h: "Scheduled events", b: [
+    { p: "An event is a job that the database runs on a schedule, like cron. The scheduler must be on: `SET GLOBAL event_scheduler = ON;`." },
+    { cap: "Clean up every night", code:
+`CREATE EVENT purge_old_carts
+ON SCHEDULE EVERY 1 DAY
+STARTS '2025-07-01 02:00:00'
+ENDS   '2026-07-01 02:00:00'
+DO
+  DELETE FROM carts WHERE updated_at < NOW() - INTERVAL 30 DAY;` },
+    { terms: [
+      ["AT", "Runs once, at a given moment."],
+      ["EVERY", "Runs again and again, at a given interval."],
+      ["STARTS", "When a repeating job begins."],
+      ["ENDS", "When a repeating job stops."] ] },
+    { tb: { hd: SYN, syn: "Programs", mono: [1], rows: [
+      ["List the events", "SHOW EVENTS;"],
+      ["See how an event was created", "SHOW CREATE EVENT purge_old_carts;"],
+      ["Pause an event", "ALTER EVENT purge_old_carts DISABLE;"],
+      ["Delete an event", "DROP EVENT IF EXISTS purge_old_carts;"] ] } } ] } ] },
+
+{ id: "access", t: "Users, Roles & Privileges", gist: "Who can connect, and what they are allowed to do.", adv: true, s: [
+  { h: "Users", b: [
+    { p: "A MySQL account is a **username and a hostname** together. `'asha'@'localhost'` and `'asha'@'%'` are two different accounts. `%` means any host." },
+    { tb: { hd: SYN, syn: "Access", mono: [1], rows: [
+      ["Create a user", "CREATE USER 'asha'@'localhost' IDENTIFIED BY 'choose-a-strong-one';"],
+      ["Lock an account so it cannot log in", "ALTER USER 'asha'@'localhost' ACCOUNT LOCK;"],
+      ["Rename a user", "RENAME USER 'asha'@'localhost' TO 'asha.k'@'localhost';"],
+      ["Delete a user", "DROP USER 'asha'@'localhost';"] ] } } ] },
+  { h: "Privileges", b: [
+    { tb: { hd: SYN, syn: "Access", mono: [1], rows: [
+      ["Let a user read and add rows", "GRANT SELECT, INSERT ON shop.* TO 'asha'@'localhost';"],
+      ["Let a user pass their rights on to others", "GRANT SELECT ON shop.* TO 'asha'@'localhost' WITH GRANT OPTION;"],
+      ["Take a right away", "REVOKE INSERT ON shop.* FROM 'asha'@'localhost';"],
+      ["See what a user may do", "SHOW GRANTS FOR 'asha'@'localhost';"] ] } },
+    { note: "**Least privilege:** give each account only what it needs. An app that only reads should not be able to `DROP`." } ] },
+  { h: "Roles", b: [
+    { p: "A role is a named bundle of privileges. Change the role once and everyone who has it changes too." },
+    { tb: { hd: SYN, syn: "Access", mono: [1], rows: [
+      ["Create a role", "CREATE ROLE 'reader';"],
+      ["Give privileges to a role", "GRANT SELECT ON shop.* TO 'reader';"],
+      ["Give a role to a user", "GRANT 'reader' TO 'asha'@'localhost';"],
+      ["Make a role active at every login", "SET DEFAULT ROLE 'reader' TO 'asha'@'localhost';"],
+      ["Switch a role on for this session", "SET ROLE 'reader';"],
+      ["See which roles are active now", "SELECT CURRENT_ROLE();"],
+      ["Take a role away from a user", "REVOKE 'reader' FROM 'asha'@'localhost';"],
+      ["Delete a role", "DROP ROLE 'reader';"] ] } },
+    { note: "A role you were given does nothing until it is active. That is what the default role is for." } ] } ] },
+
+{ id: "partitions-io", t: "Partitioning, Import & Export", gist: "Split a huge table into pieces, and move data in and out as files.", adv: true, s: [
+  { h: "Partition types", b: [
+    { p: "Partitioning stores one logical table as several pieces. A query that filters on the partition column reads only the pieces it needs (**partition pruning**)." },
+    { terms: [
+      ["RANGE", "By intervals of a number or expression, such as one piece per year."],
+      ["RANGE COLUMNS", "By intervals of plain fields, dates and text included."],
+      ["LIST", "By fixed sets of whole numbers, such as region ids."],
+      ["LIST COLUMNS", "By fixed sets of plain values, such as city names."],
+      ["HASH", "Spreads rows evenly using an expression you write."],
+      ["KEY", "Spreads rows evenly using MySQL’s own hashing of the columns."] ] },
+    { cap: "One partition per year", code:
+`CREATE TABLE sales (
+  id INT, sold_on DATE, amount DECIMAL(10,2),
+  PRIMARY KEY (id, sold_on)
+)
+PARTITION BY RANGE (YEAR(sold_on)) (
+  PARTITION p2024 VALUES LESS THAN (2025),
+  PARTITION p2025 VALUES LESS THAN (2026),
+  PARTITION pmax  VALUES LESS THAN MAXVALUE
+);` },
+    { note: "Every unique key, the primary key included, must contain the partition column. Partitioned InnoDB tables also cannot use foreign keys." } ] },
+  { h: "Partition management", b: [
+    { tb: { hd: SYN, syn: "Structure", mono: [1], rows: [
+      ["Add a partition (when there is no MAXVALUE one)", "ALTER TABLE sales ADD PARTITION (PARTITION p2026 VALUES LESS THAN (2027));"],
+      ["Remove a partition with its rows", "ALTER TABLE sales DROP PARTITION p2024;"],
+      ["Empty a partition but keep it", "ALTER TABLE sales TRUNCATE PARTITION p2024;"],
+      ["Split or merge partitions", "ALTER TABLE sales REORGANIZE PARTITION pmax INTO (PARTITION p2026 VALUES LESS THAN (2027), PARTITION pmax VALUES LESS THAN MAXVALUE);"],
+      ["Reduce the number of HASH or KEY partitions", "ALTER TABLE visits COALESCE PARTITION 2;"],
+      ["Swap a partition with a normal table", "ALTER TABLE sales EXCHANGE PARTITION p2024 WITH TABLE sales_2024;"] ] } } ] },
+  { h: "Import and export", b: [
+    { cap: "Load a CSV file", code:
+`LOAD DATA LOCAL INFILE '/path/customers.csv'
+INTO TABLE customers
+FIELDS TERMINATED BY ',' ENCLOSED BY '"'
+LINES TERMINATED BY '\\n'
+IGNORE 1 LINES
+(name, city, phone);` },
+    { cap: "Save a result to a file", code:
+`SELECT id, name, city
+INTO OUTFILE '/var/lib/mysql-files/customers.csv'
+FIELDS TERMINATED BY ',' ENCLOSED BY '"'
+LINES TERMINATED BY '\\n'
+FROM customers;` },
+    { terms: [
+      ["LOAD DATA INFILE", "Reads a file that is on the database server."],
+      ["LOAD DATA LOCAL INFILE", "Reads a file from your own computer and sends it over."],
+      ["SELECT … INTO OUTFILE", "Writes a new file on the server. It never overwrites one."],
+      ["FIELDS and LINES", "Describe the file’s format: separators, quotes and line endings."],
+      ["secure_file_priv", "The only folder the server may read from or write to. You also need the `FILE` privilege."] ] } ] } ] },
+
+{ id: "optimization", t: "Query Optimization", gist: "Find out why a query is slow, then fix it.", adv: true, s: [
+  { h: "Read the plan first", b: [
+    { tb: { hd: SYN, syn: "Inspect", mono: [1], rows: [
+      ["See how MySQL plans to run a query", "EXPLAIN SELECT * FROM orders WHERE customer_id = 5;"],
+      ["Run a query and see the real timings", "EXPLAIN ANALYZE SELECT * FROM orders WHERE customer_id = 5;"],
+      ["Refresh the statistics the optimizer uses", "ANALYZE TABLE orders;"] ] } },
+    { terms: [
+      ["type: ALL", "A full table scan. The usual suspect on a big table."],
+      ["type: ref", "An index lookup that can match several rows."],
+      ["type: const", "At most one row, found by a primary or unique key. The best case."],
+      ["rows", "MySQL’s estimate of how many rows it must examine."],
+      ["Using filesort", "The result needs an extra sort, because no index gives that order."],
+      ["Using index", "Every needed column was already there, so the table is not touched."] ] } ] },
+  { h: "Fixes that usually work", b: [
+    { ol: [
+      "**Index** the columns in `WHERE`, `JOIN` and `ORDER BY`.",
+      "Keep indexed columns **bare**: compare `ordered_at` with a range instead of wrapping it in `YEAR()`.",
+      "Select only the columns you need, not `*`.",
+      "Filter **early**: `WHERE` before `HAVING`, and aggregate before joining.",
+      "Avoid a leading wildcard. `LIKE 'abc%'` can use an index; `LIKE '%abc'` cannot.",
+      "Use `UNION ALL` when duplicates are impossible or harmless.",
+      "Match types: comparing a text column with a number skips its index." ] } ] },
+  { h: "Patterns to remember", b: [
+    { pat: { t: "Keyset pagination", for: "Instead of a big OFFSET", use: "Load page 5,000 as fast as page 1.", code:
+`-- Slow: reads and throws away 100,000 rows
+SELECT * FROM orders ORDER BY id LIMIT 20 OFFSET 100000;
+
+-- Fast: continue after the last id you showed
+SELECT * FROM orders WHERE id > 100000 ORDER BY id LIMIT 20;` } },
+    { pat: { t: "Composite index order", for: "Equality, then range or sort", use: "Speed up one customer’s orders, newest first, with a single index.", code:
+`CREATE INDEX idx_cust_date ON orders (customer_id, ordered_at);
+
+SELECT * FROM orders
+WHERE customer_id = 5
+ORDER BY ordered_at DESC;` } } ] } ] }
+];
+
+// [section, first topic, pattern, [[LeetCode number, or minus the SQL100 task number, title, difficulty, premium]], topics]
+const QUESTIONS = [
+["Select, Filter & Sort","select","SELECT and WHERE",[[-1,"Show every column of every customer","E",0,""],[-2,"List each product’s id, name and price","E",0,""],[-3,"List the delivered orders","E",0,""],[-4,"Products that cost ₹1,000 or more","E",0,""],[-5,"Active products that are in stock","E",0,""],[595,"Big Countries","E",0,""],[1757,"Recyclable and Low Fat Products","E",0,""]],["select"]],
+["Select, Filter & Sort","operators","Lists and ranges: IN, BETWEEN",[[-6,"Customers from Delhi or Mumbai, using IN","E",0,""],[-12,"Active, in-stock products from ₹500 to ₹1,500, priciest first","E",0,""],[-26,"Active products outside categories 1 and 2, using NOT IN","E",0,""],[-27,"Products with stock outside 10–50, using NOT BETWEEN","E",0,""]],["operators"]],
+["Select, Filter & Sort","operators","AND, OR and brackets",[[-13,"Placed or shipped orders that paid for shipping, oldest first","E",0,""],[-24,"Active products that are under ₹500 or out of stock: mind the brackets","M",0,""],[620,"Not Boring Movies","E",0,""]],["operators"]],
+["Select, Filter & Sort","operators","NULL checks",[[-15,"Customers with neither a phone nor a referrer","E",0,""],[-21,"Show “Not provided” where the phone is missing","E",0,""],[-29,"Shipped orders that have an employee assigned","E",0,""],[-30,"Customers outside Delhi with no phone","E",0,""],[584,"Find Customer Referee","E",0,""]],["operators"]],
+["Select, Filter & Sort","select","DISTINCT",[[-7,"Every different order status, once","E",0,""],[-16,"All cities once, A to Z; then count them","E",0,""],[1148,"Article Views I","E",0,""]],["select"]],
+["Select, Filter & Sort","select","ORDER BY, LIMIT and pages",[[-8,"Products from priciest to cheapest, ties by id","E",0,""],[-9,"The five cheapest products, ties by id","E",0,""],[-11,"Delhi and Mumbai customers, sorted by name then id","E",0,""],[-17,"Page 2 of active products, five per page","E",0,""]],["select"]],
+["Expressions, Text & Dates","operators","Arithmetic and CASE",[[-19,"Order 4: each line’s total before and after discount","E",0,""],[-20,"Label stock as out (0), low (1–20) or in stock","E",0,""],[610,"Triangle Judgement","E",0,""],[1873,"Calculate Special Bonus","E",0,""],[608,"Tree Node","M",0,""],[1468,"Calculate Salaries","M",1,""]],["operators"]],
+["Expressions, Text & Dates","operators","LIKE and wildcards",[[-14,"Products with “Book” in the name; then customers starting with A","E",0,""],[-25,"Active products without “Book” in the name","E",0,""],[-28,"Customers whose second letter is “a”","E",0,""],[1527,"Patients With a Condition","E",0,""],[3475,"DNA Pattern Recognition","M",0,""]],["operators"]],
+["Expressions, Text & Dates","operators","Regular expressions",[[1517,"Find Users With Valid E-Mails","E",0,""],[3436,"Find Valid Emails","E",0,""],[3465,"Find Products with Valid Serial Numbers","E",0,""],[3451,"Find Invalid IP Addresses","H",0,""]],["operators"]],
+["Expressions, Text & Dates","functions","String functions",[[-22,"Each customer’s email domain and name length","E",0,""],[1484,"Group Sold Products By The Date","E",0,""],[1667,"Fix Names in a Table","E",0,""],[1683,"Invalid Tweets","E",0,""],[3374,"First Letter Capitalization II","H",0,""],[1543,"Fix Product Name Format","E",1,""]],["functions"]],
+["Expressions, Text & Dates","functions","Date functions and ranges",[[-18,"Every order from January 2025, including late on the 31st","E",0,""],[-23,"Delivered orders that took more than five days","E",0,""],[197,"Rising Temperature","E",0,""],[1141,"User Activity for the Past 30 Days I","E",0,""],[1327,"List the Products Ordered in a Period","E",0,""],[1890,"The Latest Login in 2020","E",0,""],[1853,"Convert Date Format","E",1,""]],["functions"]],
+["Aggregation & Grouping","aggregates","Totals for a whole table",[[-10,"How many orders are there?","E",0,""],[-31,"Product count, min, max and average price, total stock","E",0,""],[-32,"All customers, with a phone, without a phone: one query","E",0,""],[2082,"The Number of Rich Customers","E",1,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","GROUP BY",[[-33,"Customers per city, biggest city first","E",0,""],[-41,"Orders, buyers and orders per buyer for each month of 2025","M",0,""],[-44,"Orders and shipping fees per status","E",0,""],[511,"Game Play Analysis I","E",0,""],[1693,"Daily Leads and Partners","E",0,""],[1729,"Find Followers Count","E",0,""],[1741,"Find Total Time Spent by Each Employee","E",0,""],[2356,"Number of Unique Subjects Taught by Each Teacher","E",0,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","HAVING",[[-34,"Customers with five or more orders","E",0,""],[-35,"Customers with four or more delivered orders in Jan–Jun 2025","M",0,""],[-42,"Products rated 3 or more on average, from two or more reviews","M",0,""],[-45,"Headcount and average salary of departments with three or more people","M",0,""],[-87,"Customers with two or more delivered orders","E",0,""],[596,"Classes With at Least 5 Students","E",0,""],[1050,"Actors and Directors Who Cooperated At Least Three Times","E",0,""],[1587,"Bank Account Summary II","E",0,""],[3611,"Find Overbooked Employees","M",0,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","Find duplicates",[[-43,"Employee names that appear more than once","E",0,""],[-46,"Salaries earned by more than one person","E",0,""],[182,"Duplicate Emails","E",0,""],[619,"Biggest Single Number","E",0,""],[585,"Investments in 2016","M",0,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","Conditional aggregation",[[-37,"Total, delivered, cancelled and open orders per customer","M",0,""],[1193,"Monthly Transactions I","M",0,""],[1393,"Capital Gain/Loss","M",0,""],[3220,"Odd and Even Transactions","M",0,""],[3497,"Analyze Subscription Conversion","M",0,""],[3601,"Find Drivers with Improved Fuel Efficiency","M",0,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","Rates and percentages",[[-40,"Attempts, successes, failures and success rate per payment method","M",0,""],[1211,"Queries Quality and Percentage","E",0,""],[1633,"Percentage of Users Attended a Contest","E",0,""],[1661,"Average Time of Process per Machine","E",0,""],[1934,"Confirmation Rate","M",0,""],[262,"Trips and Users","H",0,""],[1322,"Ads Performance","E",1,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","Pivot rows into columns",[[1179,"Reformat Department Table","E",0,""],[1777,"Product's Price for Each Store","E",1,""],[618,"Students Report By Geography","H",1,""]],["aggregates"]],
+["Aggregation & Grouping","aggregates","Totals from line items",[[-36,"Item sales and amount payable per order, shipping added once","E",0,""],[-38,"Average payable amount of a delivered order","M",0,""],[-39,"Units, sales and different buyers per category","M",0,""],[1251,"Average Selling Price","E",0,""],[1677,"Product's Worth Over Invoices","E",1,""]],["aggregates","joins"]],
+["Joins","joins","INNER JOIN",[[-47,"Each order with its customer’s name and city","E",0,""],[-61,"Customers who bought from the Books category","M",0,""],[-62,"Every item of every delivered order, with names","E",0,""],[1068,"Product Sales Analysis I","E",0,""],[1075,"Project Employees I","E",0,""],[3570,"Find Books with No Available Copies","E",0,""]],["joins"]],
+["Joins","joins","LEFT JOIN: keep the unmatched",[[-48,"Orders per customer, zeros included","E",0,""],[-51,"Products per category, empty categories included","E",0,""],[-54,"Each order with its employee and department, if assigned","M",0,""],[175,"Combine Two Tables","E",0,""],[577,"Employee Bonus","E",0,""],[1378,"Replace Employee ID With The Unique Identifier","E",0,""],[1407,"Top Travellers","E",0,""]],["joins"]],
+["Joins","joins","Anti-join: rows with no match",[[-49,"Customers with no orders, using LEFT JOIN","E",0,""],[-50,"Products that nobody ever ordered","E",0,""],[-57,"Reviews by people who never bought the product","M",0,""],[183,"Customers Who Never Order","E",0,""],[607,"Sales Person","E",0,""],[1581,"Customer Who Visited but Did Not Make Any Transactions","E",0,""],[1978,"Employees Whose Manager Left the Company","E",0,""],[1350,"Students With Invalid Departments","E",1,""],[1607,"Sellers With No Sales","E",1,""]],["joins"]],
+["Joins","joins","Self join",[[-52,"Each employee with their manager, if any","M",0,""],[-53,"Employees who earn more than their manager","M",0,""],[-60,"How many people each customer referred directly","M",0,""],[-64,"Each referred customer with their referrer’s name","E",0,""],[181,"Employees Earning More Than Their Managers","E",0,""],[1731,"The Number of Employees Which Report to Each Employee","E",0,""],[570,"Managers with at Least 5 Direct Reports","M",0,""],[3521,"Find Product Recommendation Pairs","M",0,""],[3554,"Find Category Recommendation Pairs","H",0,""],[613,"Shortest Distance in a Line","E",1,""]],["joins"]],
+["Joins","joins","Conditions in ON, not WHERE",[[-55,"Delivered orders per customer, zeros included","M",0,""],[-56,"Each wishlist entry, and whether it was bought","M",0,""],[-63,"Customer and product pairs both wishlisted and reviewed","M",0,""],[1158,"Market Analysis I","M",0,""]],["joins"]],
+["Joins","joins","CROSS JOIN for a full grid",[[1280,"Students and Examinations","E",0,""],[1623,"All Valid Triplets That Can Represent a Country","E",1,""],[2339,"All the Matches of the League","E",1,""]],["joins"]],
+["Joins","joins","Aggregate before joining",[[-59,"Sales, payments and refunds per order, with no double counting","M",0,""],[1364,"Number of Trusted Contacts of a Customer","M",1,""],[1555,"Bank Account Summary","M",1,""]],["joins"]],
+["Subqueries & Set Operations","subqueries","Compare with an average",[[-65,"Products above the overall average price","E",0,""],[-66,"Products above their own category’s average price","M",0,""],[-69,"Buyers whose net sales beat the average buyer’s","H",0,""],[3793,"Find Users with High Token Usage","E",0,""],[1126,"Active Businesses","M",1,""],[1867,"Orders With Maximum Quantity Above Average","M",1,""]],["subqueries"]],
+["Subqueries & Set Operations","subqueries","Second or Nth highest",[[-67,"Second-highest salary, without LIMIT or window functions","M",0,""],[176,"Second Highest Salary","M",0,""],[177,"Nth Highest Salary","M",0,""]],["subqueries"]],
+["Subqueries & Set Operations","subqueries","Best row per group",[[-68,"Highest-paid people per department, ties included, by subquery","M",0,""],[-70,"Each customer’s latest order or orders, by correlated subquery","M",0,""],[184,"Department Highest Salary","M",0,""],[1070,"Product Sales Analysis III","M",0,""],[512,"Game Play Analysis II","E",1,""]],["subqueries"]],
+["Subqueries & Set Operations","subqueries","EXISTS and NOT EXISTS",[[-71,"Bought product 1 but never product 2","M",0,""],[-72,"No orders: with NOT EXISTS, then with NOT IN","M",0,""],[-74,"Customers with both a wishlist entry and a review","M",0,""],[1084,"Sales Analysis III","E",0,""],[1083,"Sales Analysis II","E",1,""],[1398,"Customers Who Bought Products A and B but Not C","M",1,""]],["subqueries"]],
+["Subqueries & Set Operations","subqueries","ANY and ALL",[[-75,"Paid more than all, then any, of department 4","M",0,""],[586,"Customer Placing the Largest Number of Orders","E",0,""],[1076,"Project Employees II","E",1,""],[1082,"Sales Analysis I","E",1,""]],["subqueries"]],
+["Subqueries & Set Operations","aggregates","Matched several, or all",[[-58,"Products bought by two or more different customers","M",0,""],[-90,"Customers who bought in both January and February 2025","M",0,""],[-91,"Customers who bought from two or more categories","M",0,""],[1045,"Customers Who Bought All Products","M",0,""]],["aggregates","subqueries"]],
+["Subqueries & Set Operations","set-operations","UNION: stack two results",[[-73,"Delhi customers plus delivered buyers: UNION, then UNION ALL","M",0,""],[1795,"Rearrange Products Table","E",0,""],[1965,"Employees With Missing Information","E",0,""],[602,"Friend Requests II: Who Has the Most Friends","M",0,""],[1341,"Movie Rating","M",0,""],[1907,"Count Salary Categories","M",0,""]],["set-operations"]],
+["CTEs & Recursion","ctes","Break it into steps with WITH",[[-76,"Delivered orders above that customer’s own average","M",0,""],[-77,"Ordered in January 2025 but not in February","M",0,""],[3586,"Find COVID Recovery Patients","M",0,""],[1132,"Reported Posts II","M",1,""]],["ctes"]],
+["CTEs & Recursion","ctes","Recursive CTE",[[3482,"Analyze Organization Hierarchy","H",0,""],[1270,"All People Report to the Given Manager","M",1,""],[1613,"Find the Missing IDs","M",1,""],[1384,"Total Sales Amount by Year","H",1,""]],["ctes"]],
+["Window Functions","windows","Rank rows",[[178,"Rank Scores","M",0,""],[1831,"Maximum Transaction Each Day","M",1,""],[1875,"Group Employees of the Same Salary","M",1,""]],["windows"]],
+["Window Functions","windows","Top N per group",[[-78,"Top three salary levels per department, ties included","M",0,""],[-81,"Two best-selling products per category, ties included","H",0,""],[3564,"Seasonal Sales Analysis","M",0,""],[185,"Department Top Three Salaries","H",0,""],[1532,"The Most Recent Three Orders","M",1,""],[2324,"Product Sales Analysis IV","M",1,""]],["windows"]],
+["Window Functions","windows","Latest or first row per group",[[-79,"Each customer’s latest order, exactly one","M",0,""],[-84,"The newest review of each product","M",0,""],[1789,"Primary Department for Each Employee","E",0,""],[1164,"Product Price at a Given Date","M",0,""],[1174,"Immediate Food Delivery II","M",0,""],[3421,"Find Students Who Improved","M",0,""],[3626,"Find Stores with Inventory Imbalance","M",0,""],[1549,"The Most Recent Orders for Each Product","M",1,""]],["windows"]],
+["Window Functions","windows","Group value beside each row",[[-82,"Employees above their department’s average, both numbers shown","M",0,""],[-83,"Each customer’s biggest delivered order or orders","M",0,""],[1303,"Find the Team Size","E",1,""],[1077,"Project Employees III","M",1,""]],["windows"]],
+["Window Functions","windows","Running totals and moving averages",[[-80,"Running payable total per customer","M",0,""],[1204,"Last Person to Fit in the Bus","M",0,""],[1321,"Restaurant Growth","M",0,""],[534,"Game Play Analysis III","M",1,""],[1308,"Running Total for Different Genders","M",1,""],[579,"Find Cumulative Salary of an Employee","H",1,""]],["windows"]],
+["Window Functions","windows","Previous and next row: LAG, LEAD",[[180,"Consecutive Numbers","M",0,""],[626,"Exchange Seats","M",0,""],[3580,"Find Consistently Improving Employees","M",0,""],[3764,"Most Common Course Pairs","H",0,""],[1709,"Biggest Window Between Visits","M",1,""]],["windows"]],
+["Window Functions","windows","Gaps and islands: streaks",[[601,"Human Traffic of Stadium","H",0,""],[3617,"Find Students with Study Spiral Pattern","H",0,""],[3832,"Find Users with Persistent Behavior Patterns","H",0,""],[603,"Consecutive Available Seats","E",1,""],[1285,"Find the Start and End Number of Continuous Ranges","M",1,""],[1454,"Active Users","M",1,""]],["windows"]],
+["Window Functions","windows","Median",[[569,"Median Employee Salary","H",1,""],[571,"Find Median Given Frequency of Numbers","H",1,""]],["windows"]],
+["Business Problems","joins","Payments that do not add up",[[-85,"Live orders with no successful payment","M",0,""],[-86,"Live orders where paid and payable do not match","M",0,""],[-88,"Cancelled orders that were still paid for","M",0,""],[1205,"Monthly Transactions II","M",1,""]],["joins","aggregates"]],
+["Business Problems","joins","Sold and returned",[[-89,"Units sold and units returned per product","H",0,""],[1445,"Apples & Oranges","M",1,""]],["joins"]],
+["Business Problems","windows","Retention and churn",[[550,"Game Play Analysis IV","M",0,""],[3657,"Find Loyal Customers","M",0,""],[3716,"Find Churn Risk Customers","M",0,""],[1097,"Game Play Analysis V","H",1,""]],["windows","aggregates"]],
+["Business Problems","aggregates","User behaviour",[[3642,"Find Books with Polarized Opinions","M",0,""],[3705,"Find Golden Hour Customers","M",0,""],[3808,"Find Emotionally Consistent Users","M",0,""],[3673,"Find Zombie Sessions","H",0,""]],["aggregates"]],
+["Change Data & Design Tables","tables-dml","INSERT and upsert",[[-92,"Insert customer 9001, check the row, roll back","E",0,""],[-95,"Add to a wishlist, or refresh the date if it is there","M",0,""],[-98,"Copy cancelled orders to a new table, safely twice","M",0,""]],["tables-dml"]],
+["Change Data & Design Tables","tables-dml","UPDATE",[[-93,"Raise active Books prices by 10%, check, roll back","M",0,""],[627,"Swap Sex of Employees","E",0,""]],["tables-dml"]],
+["Change Data & Design Tables","tables-dml","DELETE",[[-94,"Delete old wishlist entries that were never bought, roll back","M",0,""],[196,"Delete Duplicate Emails","E",0,""]],["tables-dml"]],
+["Change Data & Design Tables","transactions","Transactions and rollback",[[-96,"Change a phone number, then prove that rollback works","E",0,""],[-97,"Sell two units only if two are left","H",0,""]],["transactions"]],
+["Change Data & Design Tables","keys","Keys and constraints",[[-99,"Build a cart table with keys, a CHECK and a unique pair","M",0,""]],["keys","tables-dml"]],
+["Change Data & Design Tables","views-indexes","Views",[[-100,"Create a sales-per-customer view and query it","M",0,""]],["views-indexes"]]
+];
+const REPO = "https://github.com/nishchal-muradia/SQL100-X-CodeWithNishchal";      // practice database, questions and answers
+// SQL100 task → [section in QUESTIONS.md, heading in ANSWERS.md]
+const TASK_AT = {"1":["beginner-warm-up","1-write-a-sql-query-to-show-all-columns-for-every-customer"],"2":["beginner-warm-up","2-write-a-sql-query-to-show-only-the-id-name-and-price-of-every-product"],"3":["beginner-warm-up","3-write-a-sql-query-to-show-all-orders-whose-status-is-delivered"],"4":["beginner-warm-up","4-write-a-sql-query-to-find-products-priced-at-1000-or-more"],"5":["beginner-warm-up","5-write-a-sql-query-to-find-active-products-with-stock-greater-than-zero"],"6":["beginner-warm-up","6-write-a-sql-query-to-find-customers-whose-city-is-either-delhi-or-mumbai-using-in"],"7":["beginner-warm-up","7-write-a-sql-query-to-list-the-distinct-statuses-found-in-the-orders-table"],"8":["beginner-warm-up","8-write-a-sql-query-to-list-products-from-highest-to-lowest-price-breaking-ties-by-product_id"],"9":["beginner-warm-up","9-write-a-sql-query-to-show-the-five-cheapest-products-breaking-price-ties-by-product_id"],"10":["beginner-warm-up","10-write-a-sql-query-to-count-the-total-number-of-orders"],"11":["querying-filtering-and-expressions","11-write-a-sql-query-to-list-customers-from-delhi-or-mumbai-sorted-by-full_name-and-then-customer_id"],"12":["querying-filtering-and-expressions","12-write-a-sql-query-to-find-active-products-priced-between-500-and-1500-inclusive-with-stock-greater-than-zero-sort-by-price-descending-then-product_id"],"13":["querying-filtering-and-expressions","13-write-a-sql-query-to-find-orders-whose-status-is-placed-or-shipped-excluding-orders-with-free-shipping-sort-by-ordered_at-then-order_id"],"14":["querying-filtering-and-expressions","14-write-a-sql-query-to-find-products-whose-name-contains-book-and-customers-whose-name-begins-with-a-write-two-queries-using-the-database-collation"],"15":["querying-filtering-and-expressions","15-write-a-sql-query-to-find-customers-with-no-phone-number-and-no-referrer-do-not-compare-null-using-the-equality-operator"],"16":["querying-filtering-and-expressions","16-write-a-sql-query-to-list-each-city-once-alphabetically-write-a-separate-query-counting-distinct-cities"],"17":["querying-filtering-and-expressions","17-write-a-sql-query-to-return-the-second-page-of-active-products-using-five-rows-per-page-sorted-by-price-descending-and-product_id-ascending"],"18":["querying-filtering-and-expressions","18-write-a-sql-query-to-find-every-order-placed-in-january-2025-including-orders-late-on-january-31-use-an-inclusive-start-and-exclusive-end-timestamp"],"19":["querying-filtering-and-expressions","19-write-a-sql-query-to-calculate-each-lines-subtotal-before-discount-and-line-sales-after-discount-for-order-4"],"20":["querying-filtering-and-expressions","20-write-a-sql-query-to-label-each-product-out_of_stock-when-stock-is-zero-low_stock-when-stock-is-120-and-in_stock-otherwise"],"21":["querying-filtering-and-expressions","21-write-a-sql-query-to-show-each-customer-with-phone_display-equal-to-their-phone-or-not-provided-when-it-is-null"],"22":["querying-filtering-and-expressions","22-write-a-sql-query-to-produce-each-customers-lowercase-email-domain-and-the-character-length-of-their-full-name"],"23":["querying-filtering-and-expressions","23-write-a-sql-query-to-calculate-calendar-days-from-order-date-to-delivery-date-for-delivered-orders-return-only-those-taking-more-than-five-days"],"24":["querying-filtering-and-expressions","24-write-a-sql-query-to-find-active-products-where-either-price-is-below-500-or-stock-is-zero-explain-why-dropping-the-parentheses-can-change-the-result"],"25":["querying-filtering-and-expressions","25-write-a-sql-query-to-list-active-products-whose-name-does-not-contain-the-text-book-anywhere-sorted-by-product_id"],"26":["querying-filtering-and-expressions","26-write-a-sql-query-to-find-active-products-whose-category_id-is-not-in-categories-1-or-2-use-not-in-and-sort-by-product_id"],"27":["querying-filtering-and-expressions","27-write-a-sql-query-to-find-products-whose-stock-quantity-is-outside-the-inclusive-range-1050-use-not-between-and-include-products-with-zero-stock"],"28":["querying-filtering-and-expressions","28-write-a-sql-query-to-find-customers-whose-second-character-in-full_name-is-a-use-the-single-character-wildcard-in-like"],"29":["querying-filtering-and-expressions","29-write-a-sql-query-to-find-shipped-orders-assigned-to-an-employee-use-is-not-null-on-employee_id-and-return-the-order-id-employee-id-and-order-timestamp"],"30":["querying-filtering-and-expressions","30-write-a-sql-query-to-find-customers-outside-delhi-whose-phone-number-is-missing-use--for-the-city-comparison-and-the-correct-null-condition-for-the-phone"],"31":["aggregation-and-grouping","31-write-a-sql-query-to-find-the-product-count-minimum-price-maximum-price-average-price-rounded-to-two-decimals-and-total-stock-quantity"],"32":["aggregation-and-grouping","32-write-a-sql-query-to-count-all-customers-customers-with-a-phone-and-customers-without-a-phone-in-one-query"],"33":["aggregation-and-grouping","33-write-a-sql-query-to-count-customers-in-each-city-order-by-count-descending-and-city-ascending"],"34":["aggregation-and-grouping","34-write-a-sql-query-to-find-customers-with-at-least-five-orders-of-any-status"],"35":["aggregation-and-grouping","35-write-a-sql-query-to-find-customers-with-at-least-four-orders-among-delivered-orders-placed-during-januaryjune-2025"],"36":["aggregation-and-grouping","36-write-a-sql-query-to-calculate-item-sales-and-payable-amount-for-every-order-including-cancelled-orders-add-each-orders-shipping-fee-exactly-once"],"37":["aggregation-and-grouping","37-write-a-sql-query-to-count-total-delivered-cancelled-and-currently-open-orders-for-every-customer-who-has-orders-open-means-placed-or-shipped"],"38":["aggregation-and-grouping","38-write-a-sql-query-to-find-average-payable-amount-across-delivered-orders-calculate-each-orders-total-before-taking-the-average"],"39":["aggregation-and-grouping","39-write-a-sql-query-to-calculate-units-sold-sales-and-distinct-buyers-for-categories-with-delivered-sales-ignore-returns"],"40":["aggregation-and-grouping","40-write-a-sql-query-to-count-attempts-successes-and-failures-for-each-payment-method-calculate-successful-amount-and-attempt-success-rate-as-a-percentage"],"41":["aggregation-and-grouping","41-write-a-sql-query-to-count-orders-unique-ordering-customers-and-orders-per-customer-for-each-month-with-orders-in-2025-include-every-status"],"42":["aggregation-and-grouping","42-write-a-sql-query-to-find-products-with-at-least-two-reviews-and-average-rating-of-at-least-3-include-average-rating-and-review-count"],"43":["aggregation-and-grouping","43-write-a-sql-query-to-find-employee-names-that-appear-more-than-once-show-each-name-and-its-number-of-occurrences"],"44":["aggregation-and-grouping","44-write-a-sql-query-to-count-orders-in-each-status-and-show-the-total-shipping-fees-for-that-status-include-every-status-present-in-the-orders-table"],"45":["aggregation-and-grouping","45-write-a-sql-query-to-show-each-departments-employee-count-and-average-salary-return-only-departments-with-at-least-three-employees-using-having"],"46":["aggregation-and-grouping","46-write-a-sql-query-to-find-salary-amounts-earned-by-more-than-one-employee-show-each-salary-and-the-number-of-employees-earning-it"],"47":["joins-and-relationship-reasoning","47-write-a-sql-query-to-list-each-order-with-the-customers-name-and-city-regardless-of-order-status"],"48":["joins-and-relationship-reasoning","48-write-a-sql-query-to-return-every-customer-with-their-number-of-orders-including-customers-with-zero-orders"],"49":["joins-and-relationship-reasoning","49-write-a-sql-query-to-find-customers-who-have-never-placed-an-order-using-a-left-join"],"50":["joins-and-relationship-reasoning","50-write-a-sql-query-to-find-products-that-have-never-appeared-in-order_items-regardless-of-order-status"],"51":["joins-and-relationship-reasoning","51-write-a-sql-query-to-return-every-category-with-its-number-of-products-including-categories-with-no-products"],"52":["joins-and-relationship-reasoning","52-write-a-sql-query-to-show-every-employee-alongside-their-managers-name-including-employees-without-a-manager"],"53":["joins-and-relationship-reasoning","53-write-a-sql-query-to-find-employees-who-earn-more-than-their-immediate-manager"],"54":["joins-and-relationship-reasoning","54-write-a-sql-query-to-show-each-order-with-its-handling-employee-and-that-employees-department-include-orders-with-no-assigned-employee"],"55":["joins-and-relationship-reasoning","55-write-a-sql-query-to-count-each-customers-delivered-orders-using-a-left-join-including-customers-with-zero-delivered-orders-place-the-status-condition-so-those-customers-remain-in-the-result"],"56":["joins-and-relationship-reasoning","56-write-a-sql-query-to-show-each-wishlist-entry-and-whether-that-customer-has-purchased-the-product-in-a-delivered-order-return-exactly-one-row-per-wishlist-entry"],"57":["joins-and-relationship-reasoning","57-write-a-sql-query-to-find-reviews-written-by-customers-who-have-never-purchased-the-reviewed-product-in-a-delivered-order"],"58":["joins-and-relationship-reasoning","58-write-a-sql-query-to-find-products-purchased-by-at-least-two-different-customers-in-delivered-orders-show-each-product-and-its-number-of-distinct-buyers"],"59":["joins-and-relationship-reasoning","59-write-a-sql-query-to-show-each-orders-item-sales-total-successful-payments-and-total-approved-refunds-include-orders-with-no-payments-or-refunds-and-avoid-multiplying-amounts-when-joining-the-tables"],"60":["joins-and-relationship-reasoning","60-write-a-sql-query-to-show-each-customer-who-referred-another-customer-along-with-their-number-of-direct-referrals-count-each-referred-customer-once"],"61":["joins-and-relationship-reasoning","61-write-a-sql-query-to-find-customers-who-purchased-a-product-from-the-books-category-in-a-delivered-order-return-each-customer-only-once"],"62":["joins-and-relationship-reasoning","62-write-a-sql-query-to-list-the-items-in-delivered-orders-showing-order-id-customer-name-product-name-quantity-and-price-charged-per-unit-return-one-row-per-order-item"],"63":["joins-and-relationship-reasoning","63-write-a-sql-query-to-find-customer-product-pairs-that-appear-in-both-wishlist-and-reviews-show-the-customer-product-and-rating-match-on-both-customer-id-and-product-id"],"64":["joins-and-relationship-reasoning","64-write-a-sql-query-to-show-each-referred-customer-alongside-the-name-of-the-customer-who-referred-them-return-one-row-per-referral-and-exclude-customers-with-no-referrer"],"65":["subqueries-ctes-and-set-reasoning","65-write-a-sql-query-to-find-products-priced-above-the-average-price-of-all-products"],"66":["subqueries-ctes-and-set-reasoning","66-write-a-sql-query-to-find-products-priced-above-the-average-price-of-products-in-their-own-category"],"67":["subqueries-ctes-and-set-reasoning","67-write-a-sql-query-to-return-the-second-highest-distinct-company-salary-without-using-limit-or-window-functions-return-one-row-with-null-if-no-second-highest-salary-exists"],"68":["subqueries-ctes-and-set-reasoning","68-write-a-sql-query-to-find-the-highest-paid-employee-or-employees-in-each-department-including-salary-ties-use-a-subquery-rather-than-a-window-function"],"69":["subqueries-ctes-and-set-reasoning","69-write-a-sql-query-to-find-buyers-whose-delivered-order-sales-exceed-the-average-delivered-order-sales-per-buyer-calculate-sales-from-order-items-after-discounts-then-subtract-approved-refunds"],"70":["subqueries-ctes-and-set-reasoning","70-write-a-sql-query-to-return-every-order-tied-for-the-latest-order-timestamp-for-its-customer-use-a-correlated-subquery"],"71":["subqueries-ctes-and-set-reasoning","71-write-a-sql-query-to-find-customers-who-bought-product-1-in-a-delivered-order-but-have-never-bought-product-2-in-a-delivered-order"],"72":["subqueries-ctes-and-set-reasoning","72-write-a-sql-query-to-find-customers-with-no-orders-using-not-exists-write-a-second-query-using-not-in-on-orderscustomer_id-and-explain-what-would-happen-if-the-subquery-could-return-null"],"73":["subqueries-ctes-and-set-reasoning","73-write-a-sql-query-to-combine-delhi-customers-and-customers-with-a-delivered-order-using-union-returning-each-customer-id-once-write-another-query-using-union-all-to-show-how-many-times-each-id-appears-across-the-two-groups"],"74":["subqueries-ctes-and-set-reasoning","74-write-a-sql-query-to-find-customers-who-have-both-a-wishlist-entry-and-a-review-the-wishlist-and-review-can-be-for-different-products-use-exists"],"75":["subqueries-ctes-and-set-reasoning","75-write-a-sql-query-to-find-employees-earning-more-than-every-employee-in-department-4-using--all-write-another-using--any-and-explain-the-difference-in-the-results"],"76":["subqueries-ctes-and-set-reasoning","76-write-a-sql-query-to-find-delivered-orders-whose-payable-amount-exceeds-that-customers-average-delivered-order-payable-amount-use-ctes-payable-amount-is-item-sales-after-discounts-plus-shipping"],"77":["subqueries-ctes-and-set-reasoning","77-write-a-sql-query-to-find-customers-who-placed-an-order-in-january-2025-but-placed-no-order-in-february-2025-use-ctes-to-define-the-two-customer-groups-include-every-order-status"],"78":["window-functions-and-ranking","78-write-a-sql-query-to-find-employees-in-the-top-three-distinct-salary-levels-within-each-department-include-ties"],"79":["window-functions-and-ranking","79-write-a-sql-query-to-return-the-latest-order-for-each-customer-who-has-ordered-if-timestamps-tie-choose-the-greatest-order_id"],"80":["window-functions-and-ranking","80-write-a-sql-query-to-show-each-delivered-orders-payable-amount-and-that-customers-running-payable-total-order-by-ordered_at-then-order_id"],"81":["window-functions-and-ranking","81-write-a-sql-query-to-find-the-two-best-selling-products-by-units-sold-in-each-category-using-delivered-orders-include-ties"],"82":["window-functions-and-ranking","82-write-a-sql-query-to-find-employees-earning-more-than-their-departments-average-salary-showing-both-amounts"],"83":["window-functions-and-ranking","83-write-a-sql-query-to-return-every-delivered-order-tied-for-its-customers-highest-payable-amount"],"84":["window-functions-and-ranking","84-write-a-sql-query-to-return-the-most-recent-review-for-each-product-with-reviews-break-timestamp-ties-by-greatest-review_id"],"85":["interview-business-problems-and-edge-cases","85-write-a-sql-query-to-find-non-cancelled-orders-with-no-successful-payment-including-orders-with-failed-payment-attempts"],"86":["interview-business-problems-and-edge-cases","86-write-a-sql-query-to-find-non-cancelled-orders-where-the-total-of-successful-payments-differs-from-the-payable-amount-show-both-amounts-and-the-difference-calculate-the-order-total-before-joining-payments"],"87":["interview-business-problems-and-edge-cases","87-write-a-sql-query-to-find-customers-with-at-least-two-delivered-orders-show-each-customers-delivered-order-count"],"88":["interview-business-problems-and-edge-cases","88-write-a-sql-query-to-find-cancelled-orders-that-have-a-successful-payment-return-each-order-once-even-if-it-has-multiple-payments"],"89":["interview-business-problems-and-edge-cases","89-write-a-sql-query-to-show-each-products-units-sold-through-delivered-orders-and-units-returned-through-approved-returns-avoid-counting-sold-units-more-than-once-when-a-product-has-multiple-return-records"],"90":["interview-business-problems-and-edge-cases","90-write-a-sql-query-to-find-customers-with-a-delivered-purchase-in-both-january-and-february-2025-return-each-customer-once"],"91":["interview-business-problems-and-edge-cases","91-write-a-sql-query-to-find-customers-who-bought-products-from-at-least-two-different-categories-through-delivered-orders-show-their-number-of-distinct-categories"],"92":["insert-update-delete-and-transactions","92-write-a-sql-query-to-insert-customer-9001-test-learner-learner9001exampletest-pune-null-phone-referrer-1-registered_at-2025-07-15-100000-select-the-inserted-row-to-verify-it-then-roll-back-the-transaction"],"93":["insert-update-delete-and-transactions","93-write-a-sql-query-to-increase-prices-of-active-products-in-the-books-category-by-10-round-prices-to-two-decimal-places-run-the-update-in-a-transaction-inspect-the-affected-products-then-roll-back"],"94":["insert-update-delete-and-transactions","94-write-a-sql-query-to-delete-wishlist-entries-added-before-2025-06-20-when-the-customer-has-never-bought-that-product-in-a-delivered-order-inspect-the-affected-rows-first-then-perform-the-deletion-in-a-transaction-and-roll-back"],"95":["insert-update-delete-and-transactions","95-write-a-sql-query-to-add-product-25-to-customer-1s-wishlist-with-timestamp-2025-07-15-100000-if-that-customer-product-pair-already-exists-update-its-timestamp-instead-use-mysqls-upsert-syntax-verify-the-row-then-roll-back"],"96":["insert-update-delete-and-transactions","96-write-a-sql-query-to-update-customer-1s-phone-number-inside-a-transaction-select-the-changed-row-roll-back-and-select-it-again-to-demonstrate-the-rollback"],"97":["insert-update-delete-and-transactions","97-write-a-sql-query-to-reduce-product-1s-stock-by-two-only-if-at-least-two-units-remain-run-it-in-a-transaction-commit-only-when-one-row-was-updated-otherwise-roll-back-explain-why-the-condition-prevents-two-buyers-from-reserving-the-same-last-units"],"98":["insert-update-delete-and-transactions","98-write-a-sql-query-to-copy-cancelled-orders-into-a-new-practice_cancelled_orders-table-using-insert--select-give-the-table-order_id-as-its-primary-key-prevent-duplicate-copies-on-a-second-run-check-the-copied-rows-then-drop-the-practice-table"],"99":["table-design-views-and-database-features","99-write-a-sql-query-to-create-practice_cart_items-with-a-primary-key-foreign-keys-to-customers-and-products-a-positive-quantity-check-and-a-unique-customer-product-pair-add-a-nullable-note-column-using-alter-table-insert-a-valid-row-then-test-the-duplicate-pair-and-invalid-quantity-constraints-separately-drop-the-practice-table-afterward"],"100":["table-design-views-and-database-features","100-write-a-sql-query-to-create-a-view-showing-every-customers-delivered-order-count-and-delivered-sales-after-discounts-including-customers-with-zero-orders-query-the-view-for-customers-with-sales-above-10000-then-drop-it-avoid-counting-an-orders-items-more-than-once"]};
+// ---------- helpers ----------
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>");
+const plain = s => String(s).replace(/\*\*|`/g, "");
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+                set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const root = document.documentElement, stage = $("#stage"), side = $("#side"), q = $("#q");
+T.forEach((t, i) => { t.i = i; t.h = (212 + i * 47) % 360; });
+
+const KW = /^(ADD|AFTER|ALL|ALTER|ANALYZE|AND|ANY|AS|ASC|AUTO_INCREMENT|BEFORE|BEGIN|BETWEEN|BIGINT|BINARY|BY|CALL|CASCADE|CASE|CHAR|CHARACTER|CHECK|CLOSE|COLLATE|COLUMN|COLUMNS|COMMENT|COMMIT|CONSTRAINT|CONTINUE|CREATE|CROSS|CURRENT|CURSOR|DATABASE|DATABASES|DATE|DATETIME|DAY|DECIMAL|DECLARE|DEFAULT|DELETE|DELIMITER|DESC|DESCRIBE|DETERMINISTIC|DISABLE|DISTINCT|DIV|DO|DROP|DUPLICATE|EACH|ELSE|ELSEIF|ENCLOSED|END|ENDS|EVENT|EVENTS|EVERY|EXCEPT|EXCHANGE|EXISTS|EXIT|EXPLAIN|FALSE|FETCH|FIELDS|FOLLOWING|FOR|FOREIGN|FROM|FULL|FUNCTION|GRANT|GRANTS|GROUP|HANDLER|HAVING|HOUR|IDENTIFIED|IF|IGNORE|IN|INDEX|INFILE|INNER|INOUT|INSERT|INT|INTERSECT|INTERVAL|INTO|IS|ITERATE|JOIN|KEY|LEAVE|LEFT|LESS|LIKE|LIMIT|LINES|LOAD|LOCAL|LOCK|LOOP|MAXVALUE|MODIFY|NOT|NULL|OFFSET|ON|OPEN|OPTION|OR|ORDER|OUT|OUTFILE|OVER|PARTITION|PRECEDING|PRIMARY|PROCEDURE|RANGE|RECURSIVE|REFERENCES|REGEXP|RELEASE|RENAME|REORGANIZE|REPLACE|RESIGNAL|RETURN|RETURNS|REVOKE|RIGHT|ROLE|ROLLBACK|ROW|ROWS|SAVEPOINT|SCHEDULE|SELECT|SET|SHOW|SIGNAL|SIGNED|SQLEXCEPTION|SQLSTATE|START|STARTS|STORED|TABLE|TABLES|TEMPORARY|TERMINATED|THAN|THEN|TO|TRANSACTION|TRIGGER|TRIGGERS|TRUE|TRUNCATE|UNBOUNDED|UNION|UNIQUE|UNSIGNED|UPDATE|USE|USER|USING|VALUES|VARCHAR|VIEW|WHEN|WHERE|WHILE|WINDOW|WITH|XOR)$/;
+function hl(src) {                                    // tiny SQL highlighter: comments, text, numbers, functions, keywords
+  const re = /(--[^\n]*|\/\*[\s\S]*?\*\/)|('(?:[^'\\]|\\.|'')*'|"(?:[^"\\]|\\.)*")|\b(\d+(?:\.\d+)?)\b|(`[^`]*`|\b[A-Za-z_]\w*\b)/g;
+  let out = "", last = 0, m;
+  while ((m = re.exec(src))) {
+    out += esc(src.slice(last, m.index)); last = re.lastIndex;
+    const t = esc(m[0]), call = src[last] === "(" && /^[A-Z_]{3,}$/.test(m[0]) && !/^(VALUES|AND|OVER|KEY|CHECK|RANGE|UNIQUE|THAN|INT|VARCHAR|DECIMAL|USING|NOT|FROM|WHERE)$/.test(m[0]);
+    out += m[1] ? `<i class="c">${t}</i>` : m[2] ? `<i class="s">${t}</i>` : m[3] ? `<i class="n">${t}</i>`
+         : call ? `<i class="t">${t}</i>` : KW.test(m[4]) ? `<i class="k">${t}</i>` : t;
+  }
+  return out + esc(src.slice(last));
+}
+// ---------- study items (drive the quiz and the flashcards) ----------
+const ITEMS = [], seen = new Set();
+function add(it) { const k = [it.ti, it.kind, it.cue, it.right].join("|"); if (!seen.has(k)) { seen.add(k); ITEMS.push(it); } }
+const ROWS = [];                                      // every "to do this, write that" row, for the syntax table
+const groupOf = (code, tb) => /^(CREATE|ALTER) USER|^(GRANT|REVOKE)/.test(code) || tb === "Access" ? "Access" : tb === "Transactions" || tb === "Programs" ? tb
+  : /^(SHOW|DESC|USE|EXPLAIN|ANALYZE|SELECT DATABASE)/.test(code) ? "Inspect" : /^(CREATE|ALTER|DROP|RENAME)/.test(code) ? "Structure"
+  : /^(INSERT|UPDATE|DELETE)/.test(code) ? "Change data" : tb === "Syntax" ? "Query" : tb;
+T.forEach(t => t.s.forEach((sec, si) => sec.b.forEach(b => {
+  if (b.tb && b.tb.syn) b.tb.rows.forEach(([what, code]) => {
+    ROWS.push({ ti: t.i, si, what, code, g: groupOf(code, b.tb.syn) });
+    if (code.length < 125) add({ ti: t.i, kind: "syn", cue: what, right: code, front: what, back: code, k: "How do you write it?" });
+  });
+  if (b.tb && b.tb.term) b.tb.rows.forEach(r => add({ ti: t.i, kind: "term", cue: plain(r[1]), right: plain(r[0]), front: plain(r[0]), back: plain(r[1]), k: "Which one is this?" }));
+  if (b.terms && !b.nq) b.terms.forEach(([term, def]) => add({ ti: t.i, kind: "term", cue: plain(def), right: plain(term), front: plain(term), back: plain(def), k: "Which term is this?" }));
+  if (b.pat && b.pat.use && !b.pat.nq) add({ ti: t.i, kind: "pat", cue: b.pat.qc || plain(b.pat.use), right: b.pat.t, front: b.pat.t, back: plain(b.pat.use), k: "What would you use?" });
+})));
+const count = ti => ITEMS.filter(it => it.ti === ti).length;
+
+// ---- practice questions ----
+const slug = t => t.toLowerCase().replace(/[^a-z0-9 \-]/g, "").replace(/[ \-]+/g, "-").replace(/^-|-$/g, "");
+const DIFF = { E: "Easy", M: "Medium", H: "Hard" };
+const SKEY = "sql-solved";                            // same key as the SQL sheet, so ticks are shared
+let solved = new Set(store.get(SKEY, []));
+T.forEach(t => {
+  t.q = QUESTIONS.filter(g => g[4].includes(t.id)).sort((a, b) => (b[1] === t.id) - (a[1] === t.id));   // its own patterns first, then shared ones
+  t.nums = [...new Set(t.q.flatMap(g => g[3].map(x => x[0])))];
+});
+const ALLNUMS = [...new Set(T.flatMap(t => t.nums))];
+const got = nums => nums.filter(n => solved.has(n)).length;
+function practice(t, openG) {
+  const s = el("section", "sec"); s.id = "s-p";
+  s.append(el("h3", "", `<span>&lt;/&gt;</span>Practice<span class="count" data-nums="${t.nums.join()}"></span>`));
+  s.append(el("p", "", `Grouped by pattern. <b>#</b> is a LeetCode problem, <b>Q</b> is a task on the free <a href="${REPO}" target="_blank" rel="noopener">SQL100 practice database</a> (MySQL). Tick a question once you have solved it.`));
+  t.q.forEach((g, gi) => {
+    const dt = el("details", "grp"); dt.open = gi === openG; dt.dataset.nums = g[3].map(x => x[0]).join();
+    dt.append(el("summary", "", `${esc(g[2])}<span class="n"></span>`));
+    g[3].forEach(([num, title, d, prem, note]) => {
+      const row = el("div", "qrow"); row.dataset.n = num;
+      const box = el("input"); box.type = "checkbox"; box.setAttribute("aria-label", "Solved: " + title);
+      box.onchange = () => { box.checked ? solved.add(num) : solved.delete(num); store.set(SKEY, [...solved]);
+        if (box.checked) { const r = box.getBoundingClientRect(); burst(r.left + 9, r.top + 9, 12); } showProgress(); };
+      const a = el("a", "", esc(title)); a.href = num < 0 ? `${REPO}/blob/main/QUESTIONS.md#${TASK_AT[-num][0]}` : `https://leetcode.com/problems/${slug(title)}/`; a.target = "_blank"; a.rel = "noopener";
+      row.append(box, el("span", "num", num < 0 ? "Q" + -num : "#" + num), a, el("span", "d " + d, DIFF[d]));
+      if (num < 0) { const s = el("a", "ans", "Answer ↗"); s.href = `${REPO}/blob/main/ANSWERS.md#${TASK_AT[-num][1]}`; s.target = "_blank"; s.rel = "noopener"; s.setAttribute("aria-label", "Answer to Q" + -num); row.append(s); }
+      if (prem) row.append(el("span", "tag", "Premium"));
+      if (note) row.title = note;
+      dt.append(row);
+    });
+    s.append(dt);
+  });
+  return s;
+}
+
+// ---------- progress ----------
+let done = new Set(store.get("sql-revision-done", []));
+function showProgress() {
+  const n = T.filter(t => done.has(t.id)).length, m = $("#m-rev");
+  m.querySelector("b").textContent = `${n}/${T.length}`; m.querySelector("i").style.setProperty("--w", n / T.length * 100 + "%");
+  $("#best").textContent = "🔥 best " + store.get("sql-revision-best", 0);
+  const ms = $("#m-sol"), sn = got(ALLNUMS);
+  ms.querySelector("b").textContent = `${sn}/${ALLNUMS.length}`; ms.querySelector("i").style.setProperty("--w", sn / ALLNUMS.length * 100 + "%");
+  $$(".qrow").forEach(r => { const on = solved.has(+r.dataset.n); r.classList.toggle("solved", on); r.querySelector("input").checked = on; });
+  $$("[data-nums]").forEach(e => { if (!e.dataset.nums) return; const nums = e.dataset.nums.split(",").map(Number), k = got(nums);
+    if (e.matches("details")) { e.querySelector(".n").textContent = `${k}/${nums.length}`; e.classList.toggle("full", k === nums.length); }
+    else e.textContent = `${k}/${nums.length} solved`; });
+  $$("[data-topic]").forEach(e => e.classList.toggle("done", done.has(e.dataset.topic)));
+  $$(".hero .mark").forEach(b => { const on = done.has(b.dataset.id); b.classList.toggle("is", on); b.textContent = on ? "✓ Revised" : "Mark as revised"; });
+}
+function toggleDone(id, at) {
+  done.has(id) ? done.delete(id) : done.add(id);
+  store.set("sql-revision-done", [...done]); showProgress();
+  if (done.has(id) && at) { const r = at.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, done.size === T.length ? 60 : 18); }
+}
+function burst(x, y, n = 16) {
+  if (calm) return;
+  for (let i = 0; i < n; i++) {
+    const b = el("i", "bit"); b.style.cssText = `left:${x}px;top:${y}px;background:hsl(${Math.random() * 360} 80% 58%)`;
+    document.body.append(b);
+    const a = Math.random() * Math.PI * 2, d = 50 + Math.random() * 110;
+    b.animate([{ transform: "translate(0,0) rotate(0)", opacity: 1 },
+               { transform: `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d + 60}px) rotate(${Math.random() * 540}deg)`, opacity: 0 }],
+              { duration: 700 + Math.random() * 500, easing: "cubic-bezier(.2,.8,.3,1)" }).onfinish = () => b.remove();
+  }
+}
+
+// ---------- rendering ----------
+function codeFig(src, cap) {
+  const f = el("figure", "code"), c = el("figcaption", "", esc(cap || "SQL")), b = el("button", "", "Copy");
+  b.onclick = () => { const ok = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1200); };
+    navigator.clipboard ? navigator.clipboard.writeText(src).then(ok, () => b.textContent = "Select & copy") : (b.textContent = "Select & copy"); };
+  c.append(b); f.append(c, el("pre", "hid", hl(src)));
+  return f;
+}
+function table(tb) {
+  const mono = tb.mono || [], wide = tb.hd.length > 1, lab = j => tb.hd.length > 2 && !tb.term && tb.hd[j] ? ` data-l="${esc(tb.hd[j])}"` : "";
+  const w = el("div", "tbl"), t = el("table", wide ? "stack" : "");
+  t.innerHTML = `<thead><tr>${tb.hd.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>` + tb.rows.map(r => "<tr>" + r.map((v, j) =>
+    mono.includes(j) ? `<td${j ? ` class="wide"` : ""}><code class="${tb.term || tb.syn ? "hid" : ""}">${hl(v)}</code></td>`
+    : `<td${j ? ` class="wide"${lab(j)}` : ""}>${j && tb.term ? `<span class="hid">${md(v)}</span>` : md(v)}</td>`).join("") + "</tr>").join("") + "</tbody>";
+  w.append(t); return w;
+}
+function block(b) {
+  if (b.p) return el("p", "", md(b.p));
+  if (b.note) return el("p", "note", md(b.note));
+  if (b.sub) return el("h4", "", md(b.sub));
+  if (b.ul) return el("ul", "", b.ul.map(x => `<li>${md(x)}</li>`).join(""));
+  if (b.ol) return el("ol", "", b.ol.map(x => `<li>${md(x)}</li>`).join(""));
+  if (b.code) return codeFig(b.code, b.cap);
+  if (b.tb) return table(b.tb);
+  if (b.terms) return el("dl", "terms", b.terms.map(([k, v]) => `<dt>${md(k)}</dt><dd><span class="hid">${md(v)}</span></dd>`).join(""));
+  if (b.pat) {
+    const p = b.pat, a = el("article", "pat");
+    a.append(el("h4", "", esc(p.t) + (p.for ? `<small>${esc(p.for)}</small>` : "")));
+    if (p.p) a.append(el("p", "", md(p.p)));
+    if (p.use) a.append(el("p", "use", `<b>Use case</b><span class="hid">${md(p.use)}</span>`));
+    if (p.ol) a.append(el("ol", "", p.ol.map(x => `<li>${md(x)}</li>`).join("")));
+    if (p.code) a.append(codeFig(p.code, p.cap));
+    return a;
+  }
+  return el("div");
+}
+const CREDIT = `<p class="credit">Designed by Priyanshu Chouhan</p><p class="credit" style="margin-top:8px;font-size:12px">This page uses Google Analytics and Microsoft Clarity to see how it is used. <button type="button" data-analytics-choices style="padding:0;border:0;background:none;color:var(--blue);font:inherit;font-weight:650;text-decoration:underline;cursor:pointer">Analytics choices</button></p>`;
+
+function renderSide(cur) {
+  side.innerHTML = `<a href="#" class="plain${cur === "home" ? " on" : ""}"><span class="no">▦</span>All topics</a>
+    <a href="#syntax-table" class="plain${cur === "syntax-table" ? " on" : ""}"><span class="no">&gt;_</span>Syntax table</a><hr>` +
+    T.map(t => `${t.adv && !T[t.i - 1].adv ? `<p class="lbl">Advanced</p>` : ""}<a href="#${t.id}" class="hue${cur === t.id ? " on" : ""}" style="--h:${t.h}" data-topic="${t.id}">
+      <span class="no">${String(t.i + 1).padStart(2, "0")}</span>${esc(t.t)}<span class="tk">✓</span></a>`).join("");
+  const on = $("a.on", side); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest" });
+}
+function renderHome() {
+  const w = el("div", "wrap"); w.style.maxWidth = "1100px";
+  w.append(el("p", "tip", "Pick a topic to revise it, then solve its practice questions. Tick the circle once the topic sticks. <b>Hide answers</b> blurs every definition, syntax and code block so you can test yourself first. The SQL is written for MySQL 8."));
+  const g = el("div", "grid");
+  T.forEach(t => {
+    const a = el("a", "tile hue"); a.href = "#" + t.id; a.dataset.topic = t.id; a.style.cssText = `--h:${t.h};--i:${t.i}`;
+    a.innerHTML = `<span class="no">${String(t.i + 1).padStart(2, "0")}</span><span class="t">${esc(t.t)}</span>
+      <span class="gist">${esc(t.gist)}</span><span class="meta">${count(t.i)} cards${t.nums.length ? ` · <span data-nums="${t.nums.join()}"></span>` : ""}</span>${t.adv ? `<span class="adv">Advanced</span>` : ""}`;
+    const tk = el("button", "tick", "✓"); tk.title = "Mark as revised"; tk.setAttribute("aria-label", `Mark ${t.t} as revised`);
+    tk.onclick = e => { e.preventDefault(); e.stopPropagation(); toggleDone(t.id, tk); };
+    a.append(tk); g.append(a);
+  });
+  w.append(g); w.insertAdjacentHTML("beforeend", CREDIT);
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+let spy = null, openG = 0;
+function renderTopic(t, jump) {
+  const w = el("div", "wrap");
+  w.append(Object.assign(el("a", "back", "← All topics"), { href: "#" }));
+  const hero = el("section", "hero");
+  hero.innerHTML = `<div class="txt"><div class="no">Topic ${String(t.i + 1).padStart(2, "0")} of ${T.length}</div><h2>${esc(t.t)}</h2><p>${esc(t.gist)}</p></div>
+    <div class="acts"><button class="btn mark" data-id="${t.id}"></button>${count(t.i) ? `<button class="btn" data-go="quiz">▶ Quiz</button><button class="btn" data-go="cards">Flashcards</button>` : ""}</div>`;
+  hero.onclick = e => { const b = e.target.closest("button"); if (!b) return;
+    b.dataset.go === "quiz" ? openGame() : b.dataset.go === "cards" ? openCards() : toggleDone(t.id, b); };
+  w.append(hero);
+  const chips = el("div", "chips"); w.append(chips);
+  t.s.forEach((sec, si) => {
+    const s = el("section", "sec"); s.id = "s-" + si;
+    s.append(el("h3", "", `<span>${si + 1}</span>${esc(sec.h)}`));
+    sec.b.forEach(b => s.append(block(b)));
+    w.append(s);
+    const c = el("button", "", esc(sec.h)); c.onclick = () => s.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    chips.append(c);
+  });
+  if (t.q.length) {
+    const s = practice(t, openG); w.append(s);
+    const c = el("button", "", "Practice"); c.onclick = () => s.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    chips.append(c);
+  }
+  const prev = T[t.i - 1], next = T[t.i + 1], nav = el("div", "nav2");
+  nav.innerHTML = (prev ? `<a href="#${prev.id}"><small>← Previous</small>${esc(prev.t)}</a>` : "<span style='flex:1'></span>") +
+                  (next ? `<a class="next" href="#${next.id}"><small>Next →</small>${esc(next.t)}</a>` : `<a class="next" href="#"><small>Done →</small>All topics</a>`);
+  w.append(nav); w.insertAdjacentHTML("beforeend", CREDIT);
+  stage.replaceChildren(w); stage.className = "hue"; stage.style.setProperty("--h", t.h); stage.scrollTop = 0;
+  spy = () => { const top = stage.getBoundingClientRect().top + 70; let on = 0;
+    $$(".sec", w).forEach((s, i) => { if (s.getBoundingClientRect().top <= top) on = i; });
+    if (chips.children[on].classList.contains("on")) return;
+    [...chips.children].forEach((c, i) => c.classList.toggle("on", i === on));
+    chips.scrollLeft = chips.children[on].offsetLeft - 40; };
+  spy();
+  if (jump != null) { const s = $("#s-" + jump, w); if (s) { s.scrollIntoView({ block: "start" }); s.classList.add("flash"); setTimeout(() => s.classList.remove("flash"), 1400); } }
+}
+stage.addEventListener("scroll", () => spy && spy(), { passive: true });
+
+const CLASSES = ["All", "Query", "Functions", "Change data", "Structure", "Inspect", "Transactions", "Programs", "Access"];
+let boFilter = "All";
+function renderCheats() {
+  const w = el("div", "wrap");
+  w.append(el("h2", "view", "Syntax table"), el("p", "tip", "Every statement and function in the guide: what you want to do, and how to write it. Turn on <b>Hide answers</b> and recall each one before tapping it."));
+  const f = el("div", "filter");
+  CLASSES.forEach(k => { const b = el("button", k === boFilter ? "on" : "", k); b.onclick = () => { boFilter = k; renderCheats(); }; f.append(b); });
+  w.append(f);
+  T.forEach(t => {
+    const rows = ROWS.filter(r => r.ti === t.i && (boFilter === "All" || r.g === boFilter)); if (!rows.length) return;
+    const s = el("section", "sec hue", `<h3><span>${t.i + 1}</span><a href="#${t.id}">${esc(t.t)}</a></h3>`); s.style.setProperty("--h", t.h);
+    s.append(table({ hd: SYN, mono: [1], syn: 1, rows: rows.map(r => [r.what, r.code]) })); w.append(s);
+  });
+  const keep = stage.dataset.view === "syntax-table" ? stage.scrollTop : 0;
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = keep;
+}
+
+// ---------- search ----------
+const INDEX = [];
+T.forEach(t => t.s.forEach((sec, si) => {
+  const put = s => INDEX.push({ ti: t.i, si, text: plain(s) });
+  put(sec.h);
+  sec.b.forEach(b => {
+    if (b.p) put(b.p); if (b.note) put(b.note); if (b.sub) put(b.sub);
+    (b.ul || b.ol || []).forEach(put);
+    if (b.terms) b.terms.forEach(([k, v]) => put(k + ": " + v));
+    if (b.tb) b.tb.rows.forEach(r => put(r.join("  ·  ")));
+    if (b.pat) { put(b.pat.t + (b.pat.for ? " (" + b.pat.for + ")" : "") + (b.pat.p ? ": " + b.pat.p : "")); if (b.pat.use) put("Use case: " + b.pat.use); (b.pat.ol || []).forEach(put); }
+  });
+}));
+T.forEach(t => t.q.forEach((g, gi) => g[3].forEach(x => INDEX.push({ ti: t.i, si: "p", gi, text: `${x[0] < 0 ? "Q" + -x[0] : "#" + x[0]} ${x[1]} (${DIFF[x[2]]})` }))));
+function renderSearch(term) {
+  const w = el("div", "wrap"), low = term.toLowerCase();
+  const hits = INDEX.filter(x => x.text.toLowerCase().includes(low));
+  w.append(el("h2", "view", `${hits.length} match${hits.length === 1 ? "" : "es"}`),
+           el("p", "tip", hits.length ? "Tap a result to jump to that section." : "Nothing matches that search. Try a shorter word."));
+  hits.slice(0, 80).forEach(x => {
+    const t = T[x.ti], i = x.text.toLowerCase().indexOf(low), from = Math.max(0, i - 60);
+    const snip = (from ? "…" : "") + esc(x.text.slice(from, i)) + "<mark>" + esc(x.text.slice(i, i + term.length)) + "</mark>" + esc(x.text.slice(i + term.length, i + term.length + 120));
+    const b = el("button", "hit hue", `<small>${esc(t.t)} · ${esc(x.si === "p" ? "Practice · " + t.q[x.gi][2] : t.s[x.si].h)}</small>${snip}`); b.style.setProperty("--h", t.h);
+    b.onclick = () => { q.value = ""; pending = x.si; openG = x.gi ?? 0; location.hash === "#" + t.id ? route() : (location.hash = t.id); };
+    w.append(b);
+  });
+  if (hits.length > 80) w.append(el("p", "tip", `Showing the first 80 of ${hits.length}.`));
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+
+// ---------- routing ----------
+let pending = null, current = null;
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1)), t = T.find(x => x.id === id), term = q.value.trim();
+  spy = null;
+  const view = term ? "search" : t ? t.id : id === "syntax-table" ? "syntax-table" : "home";
+  if (view === "search") renderSearch(term); else if (t) renderTopic(t, pending); else if (view === "syntax-table") renderCheats(); else renderHome();
+  stage.dataset.view = view; pending = null; openG = 0; current = t || null;
+  renderSide(term ? "" : view); showProgress();
+  $("#t-home").classList.toggle("on", view !== "syntax-table"); $("#t-bigo").classList.toggle("on", view === "syntax-table");
+  $("#bigo").classList.toggle("on", view === "syntax-table");
+  if (t) store.set("sql-revision-last", t.id);
+}
+addEventListener("hashchange", route);
+q.addEventListener("input", route);
+$("#brand").onclick = () => { q.value = ""; location.hash ? (location.hash = "") : route(); };
+$("#bigo").onclick = () => { q.value = ""; location.hash === "#syntax-table" ? (location.hash = "") : (location.hash = "syntax-table"); };
+
+// ---------- hide answers ----------
+function setRecall(on) {
+  document.body.classList.toggle("recall", on);
+  $$(".hid.shown").forEach(e => e.classList.remove("shown"));
+  $("#recall").classList.toggle("on", on); $("#recall").textContent = on ? "Show answers" : "Hide answers";
+  const t = $("#t-hide"); t.classList.toggle("on", on); t.setAttribute("aria-pressed", on); t.querySelector("span").textContent = on ? "Show" : "Hide";
+}
+$("#recall").onclick = () => setRecall(!document.body.classList.contains("recall"));
+stage.addEventListener("click", e => { if (!document.body.classList.contains("recall")) return;
+  const h = e.target.closest(".hid:not(.shown)"); if (h) h.classList.add("shown"); });
+
+// ---------- theme ----------
+root.dataset.theme = store.get("sql-revision-theme", null) || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+$("#theme").onclick = () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; store.set("sql-revision-theme", root.dataset.theme); };
+
+// ---------- quiz ----------
+const game = $("#game"), gBody = $("#g-body"), gTopic = $("#g-topic"), cards = $("#cards"), cBody = $("#c-body"), cTopic = $("#c-topic");
+const topicOpts = `<option value="-1">All topics</option>` + T.filter(t => count(t.i)).map(t => `<option value="${t.i}">${String(t.i + 1).padStart(2, "0")} · ${esc(t.t)}</option>`).join("");
+gTopic.innerHTML = cTopic.innerHTML = topicOpts;
+const poolFor = sel => ITEMS.filter(it => sel < 0 || it.ti === sel);
+const ROUND = 10;
+let G = null;
+function startGame() {
+  const pool = shuffle(poolFor(+gTopic.value));
+  G = { list: pool.slice(0, Math.min(ROUND, pool.length)), i: 0, score: 0, streak: 0, locked: false };
+  ask();
+}
+function options(it) {
+  const same = k => k.toLowerCase() === it.right.toLowerCase();
+  const uniq = list => [...new Set(list.map(x => x.right))].filter(k => !same(k));
+  let near = uniq(ITEMS.filter(x => x.kind === it.kind && x.ti === it.ti));
+  const far = uniq(ITEMS.filter(x => x.kind === it.kind)).filter(k => !near.includes(k));
+  const wrong = [...shuffle(near), ...shuffle(far)].slice(0, 3);
+  return shuffle([it.right, ...wrong]);
+}
+function ask() {
+  const it = G.list[G.i]; G.locked = false;
+  $("#g-score").textContent = `${G.score}/${G.list.length}`; $("#g-streak").textContent = "🔥 " + G.streak;
+  $("#g-bar").style.setProperty("--w", G.i / G.list.length * 100 + "%");
+  gBody.innerHTML = `<p class="g-kicker">${esc(it.k)} · ${esc(T[it.ti].t)}</p><p class="g-cue${it.cue.length > 70 ? " long" : ""}">${esc(it.cue)}</p><div class="g-opts"></div><div class="g-foot"><p></p></div>`;
+  options(it).forEach((o, i) => { const b = el("button", "", `<kbd>${i + 1}</kbd><span class="${it.kind}">${esc(o)}</span>`); b.style.setProperty("--i", i);
+    b.onclick = () => answer(b, o, it); $(".g-opts", gBody).append(b); });
+}
+function answer(btn, o, it) {
+  if (G.locked) return; G.locked = true;
+  const ok = o === it.right; $$(".g-opts button", gBody).forEach(b => { b.disabled = true; if (b.querySelector("span").textContent === it.right) b.classList.add("right"); });
+  if (ok) { G.score++; G.streak++; const r = btn.getBoundingClientRect(); burst(r.left + 40, r.top + r.height / 2, 10);
+            if (G.streak > store.get("sql-revision-best", 0)) { store.set("sql-revision-best", G.streak); showProgress(); } }
+  else { btn.classList.add("wrong"); G.streak = 0; }
+  $("#g-score").textContent = `${G.score}/${G.list.length}`; $("#g-streak").textContent = "🔥 " + G.streak;
+  const foot = $(".g-foot", gBody); foot.querySelector("p").innerHTML = ok ? "<b>Correct.</b>" : `The answer is <b>${esc(it.right)}</b>.`;
+  const next = el("button", "btn primary", G.i + 1 < G.list.length ? "Next →" : "See result"); next.onclick = step; foot.append(next); next.focus();
+}
+function step() { ++G.i < G.list.length ? ask() : finish(); }
+function finish() {
+  $("#g-bar").style.setProperty("--w", "100%");
+  const pct = G.score / G.list.length, msg = pct === 1 ? "Perfect round." : pct >= .8 ? "Strong recall." : pct >= .5 ? "Getting there. Revise and retry." : "Read the topic once more, then retry.";
+  gBody.innerHTML = `<div class="g-end"><p class="g-kicker">Round complete</p><div class="big">${G.score}/${G.list.length}</div><p>${msg}</p><button class="btn primary">Play again</button></div>`;
+  $("button", gBody).onclick = startGame;
+  if (pct >= .8) { const r = game.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + 120, 40); }
+}
+function openGame() { gTopic.value = current && count(current.i) ? current.i : -1; startGame(); game.showModal(); }
+gTopic.onchange = startGame;
+$("#play").onclick = openGame; $("#g-close").onclick = () => game.close();
+
+// ---------- flashcards ----------
+let C = null;
+function startCards() {
+  const list = shuffle(poolFor(+cTopic.value));
+  C = { queue: list, total: list.length, known: 0, busy: false }; showCard();
+}
+function showCard() {
+  $("#c-count").textContent = `${C.known}/${C.total}`; $("#c-bar").style.setProperty("--w", C.total ? C.known / C.total * 100 + "%" : "0%");
+  const it = C.queue[0];
+  if (!it) { cBody.innerHTML = `<div class="g-end"><p class="g-kicker">Deck complete</p><div class="big">${C.known}/${C.total}</div><p>Every card sorted into “got it”.</p><button class="btn primary">Go again</button></div>`;
+             $("button", cBody).onclick = startCards; const r = cards.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + 120, 30); return; }
+  const kick = it.kind === "syn" ? it.k : it.kind === "pat" ? "When do you use it?" : "Define";
+  cBody.innerHTML = `<button class="fc" aria-label="Flip card"><div class="fc-in">
+      <div class="fc-face"><small>${esc(kick)} · ${esc(T[it.ti].t)}</small><b class="${it.front.length > 70 ? "long" : ""}">${esc(it.front)}</b><small>tap to flip</small></div>
+      <div class="fc-face rear"><small>Answer</small><b class="${it.kind}${it.back.length > 60 ? " long" : ""}">${esc(it.back)}</b><small>${esc(it.front)}</small></div></div></button>
+    <div class="fc-acts"><button class="btn again">← Again</button><button class="btn got">Got it →</button></div>
+    <p class="fc-tip">Tap the card to flip. Swipe right if you knew it, left to see it again.</p>`;
+  const fc = $(".fc", cBody); let sx = null, dx = 0;
+  $(".again", cBody).onclick = () => rate(false); $(".got", cBody).onclick = () => rate(true);
+  fc.onpointerdown = e => { sx = e.clientX; dx = 0; fc.setPointerCapture && fc.setPointerCapture(e.pointerId); };
+  fc.onpointermove = e => { if (sx == null) return; dx = e.clientX - sx; fc.style.transform = `translateX(${dx}px) rotate(${dx / 22}deg)`; fc.style.opacity = 1 - Math.min(Math.abs(dx) / 320, .6); };
+  fc.onpointerup = fc.onpointercancel = () => { if (sx == null) return; const d = dx; sx = null; fc.style.transform = ""; fc.style.opacity = "";
+    Math.abs(d) > 70 ? rate(d > 0) : Math.abs(d) <= 8 && flip(); };
+}
+function flip() { const fc = $(".fc", cBody); if (!fc) return; fc.classList.toggle("flip"); fc.classList.remove("turn"); void fc.offsetWidth; fc.classList.add("turn"); }
+function rate(knew) {
+  if (C.busy || !C.queue.length) return; C.busy = true;
+  const it = C.queue.shift(); knew ? C.known++ : C.queue.push(it);
+  const fc = $(".fc", cBody); fc.style.transition = "transform .22s, opacity .22s"; fc.style.transform = `translateX(${knew ? 260 : -260}px) rotate(${knew ? 12 : -12}deg)`; fc.style.opacity = 0;
+  setTimeout(() => { C.busy = false; showCard(); }, calm ? 0 : 230);
+}
+function openCards() { cTopic.value = current && count(current.i) ? current.i : -1; startCards(); cards.showModal(); }
+cTopic.onchange = startCards;
+$("#flash").onclick = openCards; $("#c-close").onclick = () => cards.close();
+
+// ---------- bottom tabs (phones) ----------
+$("#t-home").onclick = () => $("#brand").click();
+$("#t-bigo").onclick = () => { q.value = ""; location.hash === "#syntax-table" ? route() : (location.hash = "syntax-table"); };
+$("#t-cards").onclick = openCards; $("#t-quiz").onclick = openGame; $("#t-hide").onclick = () => $("#recall").click();
+
+// ---------- keys ----------
+addEventListener("keydown", e => {
+  const typing = /INPUT|SELECT|TEXTAREA/.test(e.target.tagName);
+  if (game.open) { if (!typing && /^[1-4]$/.test(e.key)) { const b = $$(".g-opts button", gBody)[e.key - 1]; if (b && !b.disabled) b.click(); } return; }
+  if (cards.open) { if (typing) return;
+    if (e.key === "ArrowRight") rate(true); else if (e.key === "ArrowLeft") rate(false); else if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } return; }
+  if (e.key === "/" && !typing) { e.preventDefault(); q.focus(); }
+  else if (e.key === "Escape" && e.target === q) { q.value = ""; route(); q.blur(); }
+  else if (!typing && current && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { const n = T[current.i + (e.key === "ArrowRight" ? 1 : -1)]; if (n) location.hash = n.id; }
+});
+route();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# SQL Quick Revision
+
+> Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.
+
+- URL: https://priynshuchouhn.github.io/sql-quick-revision/
+- Author: Priyanshu Chouhan
+- Free to use, no sign-up. Progress is saved in the visitor's browser.
+
+## Topics
+
+- [SQL & Database Fundamentals](https://priynshuchouhn.github.io/sql-quick-revision/#fundamentals): Tables, rows, relationships and the five families of commands.
+- [SQL Syntax Fundamentals](https://priynshuchouhn.github.io/sql-quick-revision/#syntax): Statements, comments, names, literal values and which quote to use where.
+- [Databases & Schemas](https://priynshuchouhn.github.io/sql-quick-revision/#databases): Create, inspect and change databases and table structure.
+- [SQL Data Types](https://priynshuchouhn.github.io/sql-quick-revision/#data-types): Pick the smallest type that fits, and never store money in FLOAT.
+- [Keys & Constraints](https://priynshuchouhn.github.io/sql-quick-revision/#keys): Rules that keep rows unique, complete and correctly linked.
+- [Table Creation & Data Manipulation](https://priynshuchouhn.github.io/sql-quick-revision/#tables-dml): CREATE, INSERT, UPDATE, DELETE and how they differ from TRUNCATE and DROP.
+- [SELECT Fundamentals](https://priynshuchouhn.github.io/sql-quick-revision/#select): The clauses of a query, and the order they really run in.
+- [Operators & Expressions](https://priynshuchouhn.github.io/sql-quick-revision/#operators): Compare, combine and match values without tripping over NULL.
+- [Aggregate Functions](https://priynshuchouhn.github.io/sql-quick-revision/#aggregates): Many rows in, one number out, per group.
+- [Joins](https://priynshuchouhn.github.io/sql-quick-revision/#joins): Combine tables side by side by matching rows.
+- [Built-in Functions](https://priynshuchouhn.github.io/sql-quick-revision/#functions): The text, number, date and conversion functions you use every day.
+- [Subqueries](https://priynshuchouhn.github.io/sql-quick-revision/#subqueries): A query inside a query: in WHERE, FROM, SELECT or HAVING.
+- [Set Operations](https://priynshuchouhn.github.io/sql-quick-revision/#set-operations): Stack the results of two queries: union, intersection, difference.
+- [Views & Indexes](https://priynshuchouhn.github.io/sql-quick-revision/#views-indexes): Save a query under a name, and make lookups fast.
+- [Transactions](https://priynshuchouhn.github.io/sql-quick-revision/#transactions): All of it happens, or none of it does. Plus isolation and locks.
+- [Common Table Expressions](https://priynshuchouhn.github.io/sql-quick-revision/#ctes): Name each step of a long query, and loop with recursion.
+- [Window Functions](https://priynshuchouhn.github.io/sql-quick-revision/#windows): Calculate across related rows without collapsing them.
+- [Stored Procedures & Functions](https://priynshuchouhn.github.io/sql-quick-revision/#procedures): Programs that live in the database: variables, loops, cursors, errors.
+- [Triggers & Scheduled Events](https://priynshuchouhn.github.io/sql-quick-revision/#triggers-events): Code that runs by itself: on a row change, or on a clock.
+- [Users, Roles & Privileges](https://priynshuchouhn.github.io/sql-quick-revision/#access): Who can connect, and what they are allowed to do.
+- [Partitioning, Import & Export](https://priynshuchouhn.github.io/sql-quick-revision/#partitions-io): Split a huge table into pieces, and move data in and out as files.
+- [Query Optimization](https://priynshuchouhn.github.io/sql-quick-revision/#optimization): Find out why a query is slow, then fix it.
+
+## Related pages
+
+- [SQL Practice Sheet](https://priynshuchouhn.github.io/sql-sheet/): Free SQL practice sheet: 250 questions under 53 patterns, 150 from LeetCode and 100 on a MySQL practice database, with LeetCode sync and spaced revision.
+- [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): LeetCode questions grouped by data structure and pattern, with LeetCode sync.
+- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Data structures and algorithms revision with Java code, Big-O tables and a quiz.
