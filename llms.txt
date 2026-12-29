@@ -1,6 +1,6 @@
 # SQL Quick Revision
 
-> Interactive SQL quick revision guide: 22 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.
+> Interactive SQL quick revision guide: 26 topics from SELECT and joins to window functions, with MySQL syntax, flashcards, quizzes and practice questions.
 
 - URL: https://priynshuchouhn.github.io/sql-quick-revision/
 - Author: Priyanshu Chouhan
@@ -13,6 +13,7 @@
 - [Databases & Schemas](https://priynshuchouhn.github.io/sql-quick-revision/#databases): Create, inspect and change databases and table structure.
 - [SQL Data Types](https://priynshuchouhn.github.io/sql-quick-revision/#data-types): Pick the smallest type that fits, and never store money in FLOAT.
 - [Keys & Constraints](https://priynshuchouhn.github.io/sql-quick-revision/#keys): Rules that keep rows unique, complete and correctly linked.
+- [Normalization](https://priynshuchouhn.github.io/sql-quick-revision/#normalization): Store each fact once: 1NF to BCNF, and when to break the rules on purpose.
 - [Table Creation & Data Manipulation](https://priynshuchouhn.github.io/sql-quick-revision/#tables-dml): CREATE, INSERT, UPDATE, DELETE and how they differ from TRUNCATE and DROP.
 - [SELECT Fundamentals](https://priynshuchouhn.github.io/sql-quick-revision/#select): The clauses of a query, and the order they really run in.
 - [Operators & Expressions](https://priynshuchouhn.github.io/sql-quick-revision/#operators): Compare, combine and match values without tripping over NULL.
@@ -23,6 +24,7 @@
 - [Set Operations](https://priynshuchouhn.github.io/sql-quick-revision/#set-operations): Stack the results of two queries: union, intersection, difference.
 - [Views & Indexes](https://priynshuchouhn.github.io/sql-quick-revision/#views-indexes): Save a query under a name, and make lookups fast.
 - [Transactions](https://priynshuchouhn.github.io/sql-quick-revision/#transactions): All of it happens, or none of it does. Plus isolation and locks.
+- [MVCC & Locking Inside](https://priynshuchouhn.github.io/sql-quick-revision/#concurrency): How InnoDB lets readers and writers work together, and what it locks.
 - [Common Table Expressions](https://priynshuchouhn.github.io/sql-quick-revision/#ctes): Name each step of a long query, and loop with recursion.
 - [Window Functions](https://priynshuchouhn.github.io/sql-quick-revision/#windows): Calculate across related rows without collapsing them.
 - [Stored Procedures & Functions](https://priynshuchouhn.github.io/sql-quick-revision/#procedures): Programs that live in the database: variables, loops, cursors, errors.
@@ -30,9 +32,12 @@
 - [Users, Roles & Privileges](https://priynshuchouhn.github.io/sql-quick-revision/#access): Who can connect, and what they are allowed to do.
 - [Partitioning, Import & Export](https://priynshuchouhn.github.io/sql-quick-revision/#partitions-io): Split a huge table into pieces, and move data in and out as files.
 - [Query Optimization](https://priynshuchouhn.github.io/sql-quick-revision/#optimization): Find out why a query is slow, then fix it.
+- [Replication & Sharding](https://priynshuchouhn.github.io/sql-quick-revision/#scaling): Copies for more reads, pieces for more writes.
+- [Analytics & Data Modelling](https://priynshuchouhn.github.io/sql-quick-revision/#warehouse): Star schema, history tables, retention and funnels: the data analyst round.
 
 ## Related pages
 
 - [SQL Practice Sheet](https://priynshuchouhn.github.io/sql-sheet/): Free SQL practice sheet: 250 questions under 53 patterns, 150 from LeetCode and 100 on a MySQL practice database, with LeetCode sync and spaced revision.
+- [Java Quick Revision](https://priynshuchouhn.github.io/java-quick-revision/): Java interview revision guide with collections, streams, multithreading, JVM, flashcards and a quiz.
 - [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): LeetCode questions grouped by data structure and pattern, with LeetCode sync.
 - [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Data structures and algorithms revision with Java code, Big-O tables and a quiz.
